@@ -3095,27 +3095,14 @@
           <li><a href="#radio" class="nav-link">ラジオ・交流</a></li>
         </ul>
         <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="ダーク・ライトテーマ切り替え">☀️ ライト</button>
-        <button type="button" class="edit-toggle-btn active" id="editModeToggleBtn">✅ 編集を終了</button>
+        <button type="button" class="edit-toggle-btn active" id="editModeToggleBtn" style="display: none;">✅ 編集を終了</button>
         <button type="button" class="menu-toggle" id="menuToggleBtn" aria-label="メニューを開く">☰</button>
       </div>
     </div>
   </header>
 
   <!-- 管理者用 編集ツールバー（編集モードON時のみ表示） -->
-  <div class="admin-bar" id="adminBar">
-    <div class="admin-bar-inner">
-      <div class="admin-bar-title">🛠️ 編集モード中（各カードへ画像を直接ドロップOK） <span id="saveStatusBadge" style="display:inline-block; margin-left:8px; padding:2px 10px; border-radius:999px; font-size:12px; font-weight:700; background:rgba(255,213,79,0.16); color:var(--accent); border:1px solid rgba(255,213,79,0.35);">大容量保存OK（画像 296枚）</span></div>
-      <div class="admin-bar-actions">
-        <button type="button" class="admin-btn" id="addGoodsBtn">＋ グッズを追加</button>
-        <button type="button" class="admin-btn" id="addKoubouBtn">＋ 工房メンバーを追加</button>
-        <button type="button" class="admin-btn" id="addSafuyukeBtn">＋ さふゆ家を追加</button>
-        <button type="button" class="admin-btn" id="addMemberBtn">＋ メンバーを追加</button>
-        <button type="button" class="admin-btn" id="editSiteSettingsBtn">🎨 全体設定（バナー・各種URL）</button>
-        <button type="button" class="admin-btn" id="exportMasterHtmlBtn" title="編集モードと画像をすべて残したバックアップHTMLを保存">📦 編集用HTMLを保存</button>
-        <button type="button" class="admin-btn admin-btn-export" id="exportHtmlBtn">💾 公開用HTMLを書き出す</button>
-      </div>
-    </div>
-  </div>
+  
 
   <!-- お知らせ告知バー -->
   <div class="notice-bar" id="noticeBar">
@@ -3226,7 +3213,7 @@
         <div>
           <span class="safuyuke-role">EVENT INFORMATION</span>
           <h3 id="eventTitleDisplay" style="font-size: 22px; font-weight: 800; margin: 6px 0 0; color: var(--text-main);">次回イベント出展・お品書き</h3>
-          <div class="event-countdown-badge" id="eventCountdownDisplay" aria-live="polite"><span>⏳ 開催まであと</span><span class="cd-days">36</span><span>日</span></div>
+          <div class="event-countdown-badge" id="eventCountdownDisplay" aria-live="polite"><span>⏳ 開催まであと</span><span class="cd-days">33</span><span>日</span></div>
           <div class="event-meta-pills">
             <span class="event-meta-pill" id="eventDateDisplay">📅 日時：2027/01/24</span>
             <span class="event-meta-pill" id="eventSpaceDisplay">📍 スペース：東京流通センター(TRC)　K-8</span>
@@ -3284,7 +3271,7 @@
           <div class="series-guide-card" role="button" tabindex="0" data-series-cat="けもかん" data-drop-type="series" data-drop-id="can">
             <div class="series-guide-thumb"><img src="images/img_006.webp" alt="けもかん (32mm)"></div>
             <div class="series-guide-body">
-              <span class="series-guide-tag">CAN BADGE 32mm・62点</span>
+              <span class="series-guide-tag">CAN BADGE 32mm・124点</span>
               <h3 class="series-guide-title">けもかん (32mm)</h3>
               <p class="series-guide-desc">推しを並べて可愛い32mm缶バッジシリーズ。イベントの定番アイテム。</p>
               <span class="series-guide-cta">このシリーズを見る →</span>
@@ -3302,17 +3289,7 @@
           </div>
         </div>
     <div class="reveal filter-panel is-visible">
-      <div class="filter-tabs" id="goodsCategoryTabs" role="tablist" aria-label="グッズ種類">
-        <button type="button" class="filter-tab" data-category="all">すべて</button>
-        <button type="button" class="filter-tab" data-category="けもVキーホルダー">けもVキーホルダー</button>
-        <button type="button" class="filter-tab" data-category="けもかん">けもかん (32mm)</button>
-        <button type="button" class="filter-tab" data-category="ケモぶらりん">ケモぶらりん</button>
-        <button type="button" class="filter-tab" data-category="おもしろいもんコレクション">おもしろいもんコレクション</button>
-        <button type="button" class="filter-tab" data-category="がおがおアイコンシリーズ">がおがおアイコンシリーズ</button>
-        <button type="button" class="filter-tab active" data-category="その他">その他・企画</button>
-        <button type="button" class="filter-tab" data-category="__badge_NEW">NEW</button>
-        <button type="button" class="filter-tab" data-category="__badge_リニューアル">リニューアル</button>
-      </div>
+      <div class="filter-tabs" id="goodsCategoryTabs" role="tablist" aria-label="グッズ種類"><button type="button" class="filter-tab active" data-category="all">すべて</button><button type="button" class="filter-tab " data-category="けもVキーホルダー">けもVキーホルダー</button><button type="button" class="filter-tab " data-category="けもかん">けもかん (32mm)</button><button type="button" class="filter-tab " data-category="ケモぶらりん">ケモぶらりん</button><button type="button" class="filter-tab " data-category="おもしろいもんコレクション">おもしろいもんコレクション</button><button type="button" class="filter-tab " data-category="がおがおアイコンシリーズ">がおがおアイコンシリーズ</button><button type="button" class="filter-tab " data-category="その他">その他・企画</button><button type="button" class="filter-tab " data-category="__badge_NEW">NEW</button><button type="button" class="filter-tab " data-category="__badge_リニューアル">リニューアル</button><button type="button" class="filter-tab " data-category="__badge_イベント限定">イベント限定</button></div>
 
       <div class="filter-controls">
         <select id="goodsCharFilter" class="filter-select" aria-label="キャラクターで絞り込む"><option value="all">すべてのキャラクター</option><option value="c_01">蒼逆さふゆ</option><option value="c_02">虎来楽がるふ</option><option value="c_03">翠浜リプル</option><option value="c_04">栞屋センタ</option><option value="c_05">日葵 ときと</option><option value="c_06">来幸純胤</option><option value="c_07">若葉ヒョウガ</option><option value="c_08">大浪牙狼</option><option value="c_09">鍛冶之熊ゴロッペ</option><option value="c_10">音月たまき</option><option value="c_11">猪頭㐂福禄</option><option value="c_12">紅林夜一</option><option value="c_13">犬飼犬也</option><option value="c_14">星音ユウ</option><option value="c_15">しろべあ</option><option value="c_16">影宮さいか</option><option value="c_17">枝水アルム</option><option value="c_18">化け猫</option><option value="c_19">うたかたカオル</option><option value="c_20">犬巻ソラ</option><option value="c_21">黒井獅音</option><option value="c_23">一ノ瀬カイ</option><option value="c_24">月元拓狼</option><option value="c_25">白波らいと</option><option value="c_26">白黒悠遊</option><option value="c_27">アルク・H・グレイシャー</option><option value="c_28">葉月蓮</option><option value="c_29">川鰐グラム</option><option value="c_30">加賀見メイ</option><option value="c_31">髙島そら</option><option value="c_32">津久井 爛天</option><option value="c_33">氷輝ひろむ</option><option value="c_34">赤尾ひろき</option><option value="c_35">究魔之ルウ</option><option value="c_36">天領いくと</option><option value="c_38">天宮涼</option><option value="c_39">宮鐘セフィリオ</option><option value="c_40">雷音ガルル</option><option value="c_41">マルス・サムスクィード（マル爺）</option><option value="c_42">ヤキ イモン</option><option value="c_43">水面音春</option><option value="c_44">黒鋼ハク</option><option value="c_45">兎奈ふみづき</option><option value="c_46">狗狼カケル</option><option value="c_47">アレス</option><option value="c_48">ぬめゲコらいふ（ぬめねこ）</option><option value="c_49">ぬめゲコらいふ（ゲコわんこ）</option><option value="c_50">天魅 狼牙</option><option value="c_51">夜空 侑輝</option><option value="c_52">小憩 ノア</option><option value="c_53">月詠ハロ</option><option value="c_54">十六夜レゴシ</option><option value="c_55">風悠流 リース</option><option value="c_56">花狼ガブル</option><option value="c_57">弓影フレディ</option><option value="c_58">こな狼</option><option value="c_59">吾真神ヨシ</option><option value="c_60">シャーデン・フォルモント</option><option value="c_61">赤井セイジ</option><option value="c_62">熊田ロック</option><option value="c_new_wachakou">忠犬わちゃ公</option><option value="c_new_ginko">銀琥ウル</option><option value="c_new_mitchy">狐焜宮みっちー</option><option value="c_new_rouya">蒼月ロウヤ</option><option value="c_new_nagi">咲山ナギ</option><option value="c_new_shatora">虎鮫シャトラ</option><option value="c_new_kumagami">熊上 蒼暉</option><option value="c_new_nagisa">獅子狼ナギサ</option></select>
@@ -3335,17 +3312,17 @@
       
       <div class="edit-only bulk-price-bar" id="bulkPriceBar">
         <label for="bulkPriceTarget">💰 値段一括変更：</label>
-        <select id="bulkPriceTarget" aria-label="一括変更するシリーズ・タグ"></select>
+        <select id="bulkPriceTarget" aria-label="一括変更するシリーズ・タグ"><optgroup label="シリーズ（カテゴリ）"><option value="cat:けもVキーホルダー">けもVキーホルダー（51件）</option><option value="cat:けもかん">けもかん（124件）</option><option value="cat:ケモぶらりん">ケモぶらりん（45件）</option><option value="cat:おもしろいもんコレクション">おもしろいもんコレクション（25件）</option><option value="cat:がおがおアイコンシリーズ">がおがおアイコンシリーズ（14件）</option><option value="cat:その他">その他（5件）</option></optgroup><optgroup label="タグ"><option value="tag:おもしろいもんコレクション">＃おもしろいもんコレクション（25件）</option><option value="tag:がおがおアイコンシリーズ">＃がおがおアイコンシリーズ（14件）</option><option value="tag:ケモVキーホルダー">＃ケモVキーホルダー（51件）</option><option value="tag:ケモカン">＃ケモカン（124件）</option><option value="tag:ケモブラリン">＃ケモブラリン（45件）</option><option value="tag:ペアグッズ">＃ペアグッズ（9件）</option><option value="tag:裏表">＃裏表（5件）</option></optgroup></select>
         <input type="text" id="bulkPriceInput" placeholder="例：¥500" aria-label="変更後の値段">
         <button type="button" id="bulkPriceApplyBtn" class="btn btn-primary" style="padding:6px 12px; font-size:13px;">一括変更</button>
-        <button type="button" id="undoGoodsBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;" disabled>↩ 元に戻す (0)</button>
-        <button type="button" id="incompleteFilterBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;">⚠ 未設定チェック</button>
+        <button type="button" id="undoGoodsBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;" disabled="">↩ 元に戻す (0)</button>
+        <button type="button" id="incompleteFilterBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;">⚠ 未設定チェック (103)</button>
         <button type="button" id="openTabManagerBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;">🏷 タブ管理</button>
         <label style="margin-left:auto; font-size:12px;">
           画像圧縮：
           <select id="imgCompressPreset" aria-label="画像ドロップ時の自動リサイズ">
             <option value="480|0.70">軽量 (480px)</option>
-            <option value="640|0.78" selected>標準 (640px)</option>
+            <option value="640|0.78" selected="">標準 (640px)</option>
             <option value="960|0.82">高画質 (960px)</option>
             <option value="1200|0.85">大きめ (1200px)</option>
           </select>
@@ -3364,7 +3341,7 @@
         <input type="text" id="bulkTagInput" placeholder="タグ名" style="width:96px; padding:4px 8px; font-size:12px;">
         <button type="button" id="bulkAddTagBtn" class="btn btn-outline" style="padding:4px 8px; font-size:12px;">タグ追加</button>
         <button type="button" id="bulkRemTagBtn" class="btn btn-outline" style="padding:4px 8px; font-size:12px;">タグ削除</button>
-        <select id="bulkMoveCatSelect" aria-label="移動先シリーズ" style="font-size:12px; padding:4px 8px;"></select>
+        <select id="bulkMoveCatSelect" aria-label="移動先シリーズ" style="font-size:12px; padding:4px 8px;"><option value="けもVキーホルダー">けもVキーホルダー</option><option value="けもかん">けもかん</option><option value="ケモぶらりん">ケモぶらりん</option><option value="おもしろいもんコレクション">おもしろいもんコレクション</option><option value="がおがおアイコンシリーズ">がおがおアイコンシリーズ</option><option value="その他">その他</option></select>
         <button type="button" id="bulkMoveCatBtn" class="btn btn-outline" style="padding:4px 8px; font-size:12px;">シリーズ移動</button>
         <button type="button" id="bulkDeleteBtn" class="btn btn-outline" style="padding:4px 10px; font-size:12px; color:#dc2626; border-color:#fca5a5;">削除</button>
       </div>
@@ -3395,7 +3372,7 @@
       <div class="filter-controls">
         <input type="search" id="memberSearchInput" class="filter-input" placeholder="VTuberの名前・ふりがな・紹介文で検索...">
         <button type="button" id="randomPickBtn" class="random-pick-btn">🎲 今日の推しをひく</button>
-        <span id="memberCountText" style="font-size: 14px; color: var(--text-sub);">1名を表示中（全68名）</span>
+        <span id="memberCountText" style="font-size: 14px; color: var(--text-sub);">68名を表示中（全68名）</span>
       </div>
     </div>
 
@@ -3452,17 +3429,17 @@
         <p id="radioDescText">配信のアーカイブ再生リストや、お便り（マシュマロ）の募集はこちらから。</p>
       </div>
       <div class="radio-buttons" id="radioButtonsWrap">
-        <a href="https://www.youtube.com/channel/UCS4RJbro6Cz4kLjCWUMMMkQ" id="radioYoutubeLink" target="_blank" rel="noopener noreferrer" class="btn btn-accent">YouTube配信・アーカイブ ↗</a>
-        <a href="https://marshmallow-qa.com/sousakasahuyu?t=9kpKGE&utm_medium=url_text&utm_source=promotion" id="radioMarshmallowLink" target="_blank" rel="noopener noreferrer" class="btn btn-outline">お便り（マシュマロ） ↗</a>
+        <a href="https://www.youtube.com/" id="radioYoutubeLink" target="_blank" rel="noopener noreferrer" class="btn btn-accent">YouTube配信・アーカイブ ↗</a>
+        <a href="https://marshmallow-qa.com/" id="radioMarshmallowLink" target="_blank" rel="noopener noreferrer" class="btn btn-outline">お便り（マシュマロ） ↗</a>
       </div>
     </div>
 
     <div class="embed-card reveal is-visible">
       <h3>🎬 さふがるラジオ 配信リスト（YouTube）</h3>
-      <div class="embed-frame-wrap" id="youtubeEmbedWrap"><iframe src="https://www.youtube.com/embed/videoseries?list=PLlEKLCM34fPueMuk0uDRBnKraf2u5JnPu" title="さふがるラジオ 再生リスト" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe></div>
+      <div class="embed-frame-wrap" id="youtubeEmbedWrap"><iframe src="https://www.youtube.com/embed/videoseries?list=PLlEKLCM34fPueMuk0uDRBnKraf2u5JnPu" title="ピックアップ動画" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy"></iframe></div>
       <div class="yt-fallback-bar">
         <span>※ ローカルファイルではブラウザ制限により動画が表示されない場合があります。</span>
-        <a href="https://youtube.com/playlist?list=PLlEKLCM34fPueMuk0uDRBnKraf2u5JnPu&si=MUjnbKEqvcbL6ILM" target="_blank" rel="noopener noreferrer" class="btn btn-accent" style="padding:6px 14px; font-size:12.5px;">▶ YouTubeで再生リストを開く ↗</a>
+        <a href="https://youtube.com/playlist?list=PLlEKLCM34fPueMuk0uDRBnKraf2u5JnPu&amp;si=MUjnbKEqvcbL6ILM" target="_blank" rel="noopener noreferrer" class="btn btn-accent" style="padding:6px 14px; font-size:12.5px;">▶ YouTubeで再生リストを開く ↗</a>
       </div>
     </div>
     </div>
@@ -3521,14 +3498,7 @@
         </div>
         <div class="form-group">
           <label for="egCategory">グッズ種類</label>
-          <select id="egCategory">
-            <option value="けもVキーホルダー">けもVキーホルダー</option>
-            <option value="けもかん">けもかん</option>
-            <option value="ケモぶらりん">ケモぶらりん</option>
-            <option value="おもしろいもんコレクション">おもしろいもんコレクション</option>
-            <option value="がおがおアイコンシリーズ">がおがおアイコンシリーズ</option>
-            <option value="その他">その他</option>
-          </select>
+          <select id="egCategory"><option value="けもVキーホルダー">けもVキーホルダー</option><option value="けもかん">けもかん</option><option value="ケモぶらりん">ケモぶらりん</option><option value="おもしろいもんコレクション">おもしろいもんコレクション</option><option value="がおがおアイコンシリーズ">がおがおアイコンシリーズ</option><option value="その他">その他</option></select>
         </div>
         <div class="form-group">
           <label for="egChar">担当キャラクター</label>
@@ -3577,7 +3547,17 @@
             <button type="button" id="egClearImg2" class="btn btn-outline" style="padding:4px 10px; font-size:12px; align-self:flex-start;">裏画像をクリア</button>
           </div>
         </div>
-        <button type="submit" class="btn btn-accent">この内容で保存する</button>
+        <div class="form-group">
+          <label>商品画像のサイズ・収まり調整</label>
+          <div class="img-scale-controls">
+            <span style="min-width:68px;">倍率：<strong id="egImgScaleVal">100%</strong></span>
+            <input type="range" id="egImgScale" min="50" max="150" step="5" value="100">
+            <select id="egImgFit" aria-label="画像の表示方法">
+              <option value="cover">枠いっぱい (切り抜き)</option>
+              <option value="contain">全体を表示 (余白あり)</option>
+            </select>
+          </div>
+        </div><button type="submit" class="btn btn-accent">この内容で保存する</button>
       </form>
     </div>
   </div>
@@ -3993,7 +3973,15 @@
     "keyholder": "images/img_005.webp",
     "can": "images/img_006.webp",
     "burarin": "images/img_007.webp"
-  }
+  },
+  "customCategoryTabs": [
+    "けもVキーホルダー",
+    "けもかん",
+    "ケモぶらりん",
+    "おもしろいもんコレクション",
+    "がおがおアイコンシリーズ",
+    "その他"
+  ]
 };
 
     const DEFAULT_KOUBOU_DATA = [
