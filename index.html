@@ -3073,6 +3073,11 @@
     }
     .img-scale-controls input[type="range"] { flex: 1; min-width: 120px; }
   </style>
+<style id="safuyuPublicFixStyle">
+  body:not(.is-editing) .edit-only,
+  #quickEditNewsBtn,
+  #quickEditEventBtn { display: none !important; }
+</style>
 </head>
 <body class="light-theme">
   <div class="scroll-progress" id="scrollProgress" style="width: 1.17867%;"></div>
@@ -3193,7 +3198,7 @@
     <div class="news-board-card">
       <div class="news-board-header">
         <h2 class="news-board-title" id="newsBoardTitleDisplay">📢 お知らせ</h2>
-        <button type="button" class="btn btn-outline edit-only" id="quickEditNewsBtn" style="font-size: 12px; padding: 6px 12px;">✏️ お知らせを編集</button>
+        
       </div>
       <p class="news-board-body" id="newsBoardBodyDisplay">公式サイトがリニューアルしました！！</p>
     </div>
@@ -3219,7 +3224,7 @@
             <span class="event-meta-pill" id="eventSpaceDisplay">📍 スペース：東京流通センター(TRC)　K-8</span>
           </div>
           <p id="eventDescDisplay" style="font-size: 14px; line-height: 1.7; color: var(--text-sub); margin-bottom: 14px;">イベント名・日時・スペース番号・お品書き画像は「⚙️ 編集モード → 🎨 全体設定」から設定できます（画像は右の枠へ直接ドロップでも設定可能）。</p>
-          <button type="button" class="btn btn-accent edit-only" id="quickEditEventBtn" style="font-size: 13px; padding: 8px 16px;">✏️ イベント・お品書きを編集</button>
+          
         </div>
         <div class="event-oshinagaki-box" id="eventImageWrap"><img src="images/img_003.webp" alt="イベントお品書き"></div>
       </div>
@@ -10821,8 +10826,8 @@
       });
 
       // 管理者バーボタン
-      document.getElementById("addGoodsBtn").addEventListener("click", () => openEditGoodsModal(null));
-      document.getElementById("addKoubouBtn").addEventListener("click", () => openEditSafuyukeModal(null, "koubou"));
+      document.getElementById("addGoodsBtn")?.addEventListener("click", () => openEditGoodsModal(null));
+      document.getElementById("addKoubouBtn")?.addEventListener("click", () => openEditSafuyukeModal(null, "koubou"));
       document.getElementById("koubouGrid").addEventListener("click", e => {
         const editBtn = e.target.closest("[data-edit-koubou]");
         if (editBtn) return openEditSafuyukeModal(editBtn.dataset.editKoubou, "koubou");
@@ -10835,7 +10840,7 @@
           openModal("confirmDeleteModal");
         }
       });
-      document.getElementById("addSafuyukeBtn").addEventListener("click", () => openEditSafuyukeModal(null, "safuyuke"));
+      document.getElementById("addSafuyukeBtn")?.addEventListener("click", () => openEditSafuyukeModal(null, "safuyuke"));
       document.getElementById("safuyukeGrid").addEventListener("click", e => {
         const editBtn = e.target.closest("[data-edit-safuyuke]");
         if (editBtn) return openEditSafuyukeModal(editBtn.dataset.editSafuyuke);
@@ -10891,8 +10896,8 @@
         closeModal("editSafuyukeModal");
         showToast((isKoubou ? "工房メンバー" : "さふゆ家メンバー") + "を保存しました");
       });
-      document.getElementById("addMemberBtn").addEventListener("click", () => openEditMemberModal(null));
-      document.getElementById("editSiteSettingsBtn").addEventListener("click", openSiteSettingsModal);
+      document.getElementById("addMemberBtn")?.addEventListener("click", () => openEditMemberModal(null));
+      document.getElementById("editSiteSettingsBtn")?.addEventListener("click", openSiteSettingsModal);
       const qNbBtn = document.getElementById("quickEditNewsBtn");
       if (qNbBtn) qNbBtn.addEventListener("click", openSiteSettingsModal);
       const qEvBtn = document.getElementById("quickEditEventBtn");
@@ -11097,7 +11102,7 @@
         });
       }
 
-      document.getElementById("exportHtmlBtn").addEventListener("click", () => {
+      document.getElementById("exportHtmlBtn")?.addEventListener("click", () => {
         const html = buildExportHtml();
         document.getElementById("exportCodeBox").value = html;
         openModal("exportModal");
@@ -12713,4 +12718,32 @@
     </div>
   </div>
 
+<script id="safuyuModalFixScript">
+  (function () {
+    function hideModalEl(el) {
+      if (!el) return;
+      el.classList.remove("open");
+    }
+    document.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-close-modal], .modal-close");
+      if (btn) {
+        var targetId = btn.getAttribute("data-close-modal");
+        if (targetId) {
+          hideModalEl(document.getElementById(targetId));
+        } else {
+          hideModalEl(btn.closest(".modal-backdrop"));
+        }
+        return;
+      }
+      if (e.target.classList && e.target.classList.contains("modal-backdrop")) {
+        hideModalEl(e.target);
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        document.querySelectorAll(".modal-backdrop.open").forEach(hideModalEl);
+      }
+    });
+  })();
+</script>
 </body></html>
