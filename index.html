@@ -1,5 +1,13 @@
 <!DOCTYPE html>
 <html lang="ja"><head>
+<!-- Google tag -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T96276SS"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>さふがる工房 ＆ さふゆ家｜公式サイト</title>
@@ -3073,6 +3081,11 @@
     }
     .img-scale-controls input[type="range"] { flex: 1; min-width: 120px; }
   </style>
+<style id="safuyuPublicFixStyle">
+  body:not(.is-editing) .edit-only,
+  #quickEditNewsBtn,
+  #quickEditEventBtn { display: none !important; }
+</style>
 </head>
 <body class="">
   <div class="scroll-progress" id="scrollProgress" style="width: 15.4793%;"></div>
@@ -3193,7 +3206,7 @@
     <div class="news-board-card">
       <div class="news-board-header">
         <h2 class="news-board-title" id="newsBoardTitleDisplay">📢 お知らせ</h2>
-        <button type="button" class="btn btn-outline edit-only" id="quickEditNewsBtn" style="font-size: 12px; padding: 6px 12px;">✏️ お知らせを編集</button>
+        
       </div>
       <p class="news-board-body" id="newsBoardBodyDisplay">公式サイトがリニューアルしました！！</p>
     </div>
@@ -3204,7 +3217,7 @@
     <div class="section-header">
       <div>
         <h2 class="section-title">🎪 イベント出展・お品書き</h2>
-        <p class="section-subtitle">即売会・展示イベントの参加情報とお品書き画像（予定がない時期は全体設定から非表示にできます）</p>
+        <p class="section-subtitle">即売会・展示イベントの参加情報とお品書き画像</p>
       </div>
       <button type="button" class="collapse-btn" data-collapse-target="eventNotice" aria-expanded="true">▲ 折りたたむ</button>
     </div>
@@ -3218,8 +3231,8 @@
             <span class="event-meta-pill" id="eventDateDisplay">📅 日時：2027/01/24</span>
             <span class="event-meta-pill" id="eventSpaceDisplay">📍 スペース：東京流通センター(TRC)　K-8</span>
           </div>
-          <p id="eventDescDisplay" style="font-size: 14px; line-height: 1.7; color: var(--text-sub); margin-bottom: 14px;">イベント名・日時・スペース番号・お品書き画像は「⚙️ 編集モード → 🎨 全体設定」から設定できます（画像は右の枠へ直接ドロップでも設定可能）。</p>
-          <button type="button" class="btn btn-accent edit-only" id="quickEditEventBtn" style="font-size: 13px; padding: 8px 16px;">✏️ イベント・お品書きを編集</button>
+          <p id="eventDescDisplay" style="font-size: 14px; line-height: 1.7; color: var(--text-sub); margin-bottom: 14px;"></p>
+          
         </div>
         <div class="event-oshinagaki-box" id="eventImageWrap"><img src="images/img_003.webp" alt="イベントお品書き"></div>
       </div>
@@ -3826,7 +3839,7 @@
   <div class="mascot-stage" id="mascotStage" aria-hidden="true">
     <div class="mascot-track">
       <div class="mascot-walker" id="mascotWalker1" title="クリックでしゃべるよ！">
-        <div class="mascot-sprite" id="mascotSprite1"><img src="images/img_012.png" alt="マー君（赤い虎型テレビ）" style="width:100%height:100%;object-fit:contain;"></div>
+        <div class="mascot-sprite" id="mascotSprite1"><img src="images/img_012.png" alt="マー君（赤い虎型テレビ）" style="width:100%;height:100%;object-fit:contain;"></div>
       </div>
     </div>
   </div>
@@ -3940,7 +3953,7 @@
   "eventDate": "📅 日時：2027/01/24",
   "eventTargetDate": "2027-01-24",
   "eventSpace": "📍 スペース：東京流通センター(TRC)　K-8",
-  "eventDesc": "イベント名・日時・スペース番号・お品書き画像は「⚙️ 編集モード → 🎨 全体設定」から設定できます（画像は右の枠へ直接ドロップでも設定可能）。",
+  "eventDesc": "",
   "eventImageUrl": "images/img_003.webp",
   "carouselEnabled": true,
   "carouselSlides": [
@@ -5153,8 +5166,8 @@
     "id": "g_1797517457299",
     "title": "がおがおアイコンシリーズ　虎来楽がるふ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_02",
+    "characterName": "虎来楽がるふ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5169,8 +5182,8 @@
     "id": "g_1797518077351_744",
     "title": "がおがおアイコンシリーズ　紅林夜一2",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_12",
+    "characterName": "紅林夜一",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5185,8 +5198,8 @@
     "id": "g_1797518054767_383",
     "title": "がおがおアイコンシリーズ　紅林夜一",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_12",
+    "characterName": "紅林夜一",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5201,8 +5214,8 @@
     "id": "g_1797518043119_732",
     "title": "がおがおアイコンシリーズ　氷輝 ひろむ2",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_33",
+    "characterName": "氷輝ひろむ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5217,8 +5230,8 @@
     "id": "g_1797518041687_12",
     "title": "がおがおアイコンシリーズ　氷輝 ひろむ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_33",
+    "characterName": "氷輝ひろむ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5233,8 +5246,8 @@
     "id": "g_1797518041279_318",
     "title": "がおがおアイコンシリーズ　赤井セイジ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_61",
+    "characterName": "赤井セイジ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5249,8 +5262,8 @@
     "id": "g_1797518040935_576",
     "title": "がおがおアイコンシリーズ　マル爺",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_41",
+    "characterName": "マルス・サムスクィード（マル爺）",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5265,8 +5278,8 @@
     "id": "g_1797517998367_392",
     "title": "がおがおアイコンシリーズ　虎闇ガルフ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_torayami_garufu",
+    "characterName": "虎闇ガルフ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5281,8 +5294,8 @@
     "id": "g_1797517997847_621",
     "title": "がおがおアイコンシリーズ　雷音ガルル",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_40",
+    "characterName": "雷音ガルル",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5297,8 +5310,8 @@
     "id": "g_1797517997422_369",
     "title": "がおがおアイコンシリーズ　宮鐘セフィリオ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_39",
+    "characterName": "宮鐘セフィリオ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5313,8 +5326,8 @@
     "id": "g_1797517996864_137",
     "title": "がおがおアイコンシリーズ　天宮涼",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_38",
+    "characterName": "天宮涼",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5329,8 +5342,8 @@
     "id": "g_1797517996399_95",
     "title": "がおがおアイコンシリーズ　髙島そら",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_31",
+    "characterName": "髙島そら",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5345,8 +5358,8 @@
     "id": "g_1797517996032_934",
     "title": "がおがおアイコンシリーズ　加賀見メイ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_30",
+    "characterName": "加賀見メイ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5377,8 +5390,8 @@
     "id": "g_1797517353058_63",
     "title": "おもしろイモンコレクション　赤井セイジ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_61",
+    "characterName": "赤井セイジ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5393,8 +5406,8 @@
     "id": "g_1797517102057_967",
     "title": "おもしろイモンコレクション　狗狼カケル",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_46",
+    "characterName": "狗狼カケル",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5409,8 +5422,8 @@
     "id": "g_1797517096839_896",
     "title": "おもしろイモンコレクション　熊田ロック",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_62",
+    "characterName": "熊田ロック",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5425,8 +5438,8 @@
     "id": "g_1797517084536_700",
     "title": "おもしろイモンコレクション　音月たまき",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_10",
+    "characterName": "音月たまき",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5441,8 +5454,8 @@
     "id": "g_1797516446640_662",
     "title": "おもしろイモンコレクション　白波 らいと",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_25",
+    "characterName": "白波らいと",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5457,8 +5470,8 @@
     "id": "g_1797516434968_475",
     "title": "おもしろイモンコレクション　化け猫",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_18",
+    "characterName": "化け猫",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5473,8 +5486,8 @@
     "id": "g_1797516434172_874",
     "title": "おもしろイモンコレクション　天魅 狼牙",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_50",
+    "characterName": "天魅 狼牙",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5489,8 +5502,8 @@
     "id": "g_1797516433737_581",
     "title": "おもしろイモンコレクション　雷音ガルル",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_40",
+    "characterName": "雷音ガルル",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5505,8 +5518,8 @@
     "id": "g_1797516418832_591",
     "title": "おもしろイモンコレクション　猪頭㐂福禄",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_11",
+    "characterName": "猪頭㐂福禄",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5521,8 +5534,8 @@
     "id": "g_1797516418307_581",
     "title": "おもしろイモンコレクション　大浪牙狼",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_08",
+    "characterName": "大浪牙狼",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5537,8 +5550,8 @@
     "id": "g_1797516417800_384",
     "title": "おもしろイモンコレクション　黒鋼ハク",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_44",
+    "characterName": "黒鋼ハク",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5553,8 +5566,8 @@
     "id": "g_1797516417343_313",
     "title": "おもしろイモンコレクション　若葉ヒョウガ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_07",
+    "characterName": "若葉ヒョウガ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5569,8 +5582,8 @@
     "id": "g_1797516416938_302",
     "title": "おもしろイモンコレクション　マル爺",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_41",
+    "characterName": "マルス・サムスクィード（マル爺）",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5585,8 +5598,8 @@
     "id": "g_1797516416524_965",
     "title": "おもしろイモンコレクション　白黒悠遊",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_26",
+    "characterName": "白黒悠遊",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5601,8 +5614,8 @@
     "id": "g_1797516416111_77",
     "title": "おもしろイモンコレクション　宮鐘セフィリオ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_39",
+    "characterName": "宮鐘セフィリオ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5617,8 +5630,8 @@
     "id": "g_1797516393311_915",
     "title": "おもしろイモンコレクション　兎奈ふみづき",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_45",
+    "characterName": "兎奈ふみづき",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5633,8 +5646,8 @@
     "id": "g_1797516392784_9",
     "title": "おもしろイモンコレクション　氷輝 ひろむ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_33",
+    "characterName": "氷輝ひろむ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5649,8 +5662,8 @@
     "id": "g_1797516392296_851",
     "title": "おもしろイモンコレクション　天魅 狼牙",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_50",
+    "characterName": "天魅 狼牙",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5665,8 +5678,8 @@
     "id": "g_1797516391759_531",
     "title": "おもしろイモンコレクション　髙島そら",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_31",
+    "characterName": "髙島そら",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5681,8 +5694,8 @@
     "id": "g_1797516391324_231",
     "title": "おもしろイモンコレクション　天宮涼",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_38",
+    "characterName": "天宮涼",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5697,8 +5710,8 @@
     "id": "g_1797516390857_304",
     "title": "おもしろイモンコレクション　翠浜 リプル",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_03",
+    "characterName": "翠浜リプル",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5713,8 +5726,8 @@
     "id": "g_1797516390038_885",
     "title": "おもしろイモンコレクション　加賀見メイ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_30",
+    "characterName": "加賀見メイ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5729,8 +5742,8 @@
     "id": "g_1797516363656_292",
     "title": "おもしろイモンコレクション　虎闇ガルフ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_torayami_garufu",
+    "characterName": "虎闇ガルフ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5745,8 +5758,8 @@
     "id": "g_1797516454665_205",
     "title": "おもしろイモンコレクション　虎来楽がるふ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_01",
-    "characterName": "蒼逆さふゆ",
+    "characterId": "c_02",
+    "characterName": "虎来楽がるふ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -10821,8 +10834,8 @@
       });
 
       // 管理者バーボタン
-      document.getElementById("addGoodsBtn").addEventListener("click", () => openEditGoodsModal(null));
-      document.getElementById("addKoubouBtn").addEventListener("click", () => openEditSafuyukeModal(null, "koubou"));
+      document.getElementById("addGoodsBtn")?.addEventListener("click", () => openEditGoodsModal(null));
+      document.getElementById("addKoubouBtn")?.addEventListener("click", () => openEditSafuyukeModal(null, "koubou"));
       document.getElementById("koubouGrid").addEventListener("click", e => {
         const editBtn = e.target.closest("[data-edit-koubou]");
         if (editBtn) return openEditSafuyukeModal(editBtn.dataset.editKoubou, "koubou");
@@ -10835,7 +10848,7 @@
           openModal("confirmDeleteModal");
         }
       });
-      document.getElementById("addSafuyukeBtn").addEventListener("click", () => openEditSafuyukeModal(null, "safuyuke"));
+      document.getElementById("addSafuyukeBtn")?.addEventListener("click", () => openEditSafuyukeModal(null, "safuyuke"));
       document.getElementById("safuyukeGrid").addEventListener("click", e => {
         const editBtn = e.target.closest("[data-edit-safuyuke]");
         if (editBtn) return openEditSafuyukeModal(editBtn.dataset.editSafuyuke);
@@ -10891,8 +10904,8 @@
         closeModal("editSafuyukeModal");
         showToast((isKoubou ? "工房メンバー" : "さふゆ家メンバー") + "を保存しました");
       });
-      document.getElementById("addMemberBtn").addEventListener("click", () => openEditMemberModal(null));
-      document.getElementById("editSiteSettingsBtn").addEventListener("click", openSiteSettingsModal);
+      document.getElementById("addMemberBtn")?.addEventListener("click", () => openEditMemberModal(null));
+      document.getElementById("editSiteSettingsBtn")?.addEventListener("click", openSiteSettingsModal);
       const qNbBtn = document.getElementById("quickEditNewsBtn");
       if (qNbBtn) qNbBtn.addEventListener("click", openSiteSettingsModal);
       const qEvBtn = document.getElementById("quickEditEventBtn");
@@ -11097,7 +11110,7 @@
         });
       }
 
-      document.getElementById("exportHtmlBtn").addEventListener("click", () => {
+      document.getElementById("exportHtmlBtn")?.addEventListener("click", () => {
         const html = buildExportHtml();
         document.getElementById("exportCodeBox").value = html;
         openModal("exportModal");
@@ -11240,9 +11253,9 @@
       const s1 = document.getElementById("mascotSprite1");
       if (!s1) return;
       if (SITE_SETTINGS.mascotUrl) {
-        s1.innerHTML = `<img src="${escapeHtml(SITE_SETTINGS.mascotUrl)}" alt="マー君" style="width:100%height:100%;object-fit:contain;">`;
+        s1.innerHTML = `<img src="${escapeHtml(SITE_SETTINGS.mascotUrl)}" alt="マー君" style="width:100%;height:100%;object-fit:contain;">`;
       } else {
-        s1.innerHTML = `<img src="${DEFAULT_MAA_IMG}" alt="マー君（赤い虎型テレビ）" style="width:100%height:100%;object-fit:contain;">`;
+        s1.innerHTML = `<img src="${DEFAULT_MAA_IMG}" alt="マー君（赤い虎型テレビ）" style="width:100%;height:100%;object-fit:contain;">`;
       }
     }
 
@@ -12713,4 +12726,37 @@
     </div>
   </div>
 
+<script id="safuyuModalFixScript">
+  (function () {
+    function hideModalEl(el) {
+      if (!el) return;
+      el.classList.remove("open");
+    }
+    document.addEventListener("click", function (e) {
+      var btn = e.target.closest("[data-close-modal], .modal-close");
+      if (btn) {
+        var targetId = btn.getAttribute("data-close-modal");
+        if (targetId) {
+          hideModalEl(document.getElementById(targetId));
+        } else {
+          hideModalEl(btn.closest(".modal-backdrop"));
+        }
+        return;
+      }
+      if (e.target.classList && e.target.classList.contains("modal-backdrop")) {
+        hideModalEl(e.target);
+      }
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") {
+        document.querySelectorAll(".modal-backdrop.open").forEach(hideModalEl);
+      }
+    });
+  })();
+</script>
+<div id="safuyuGaPrivacyNote" style="text-align:center;font-size:11.5px;color:#94a3b8;padding:12px 16px 64px;line-height:1.6;">
+  当サイトではアクセス解析のため Google アナリティクス（Cookieを使用）を利用しています。詳細は
+  <a href="https://www.google.com/policies/privacy/partners/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;text-decoration:underline;">Google のポリシー</a>
+  をご確認ください。
+</div>
 </body></html>
