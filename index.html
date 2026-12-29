@@ -1,13 +1,5 @@
 <!DOCTYPE html>
 <html lang="ja"><head>
-<!-- Google tag -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T96276SS"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>さふがる工房 ＆ さふゆ家｜公式サイト</title>
@@ -3087,8 +3079,8 @@
   #quickEditEventBtn { display: none !important; }
 </style>
 </head>
-<body class="">
-  <div class="scroll-progress" id="scrollProgress" style="width: 15.4793%;"></div>
+<body class="light-theme">
+  <div class="scroll-progress" id="scrollProgress" style="width: 1.17867%;"></div>
 
   <!-- 固定ヘッダー -->
   <header class="site-header">
@@ -3107,7 +3099,7 @@
           <li><a href="#schedule" class="nav-link">さふゆ家カレンダー</a></li>
           <li><a href="#radio" class="nav-link">ラジオ・交流</a></li>
         </ul>
-        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="ダーク・ライトテーマ切り替え">☀️ ライト</button>
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" aria-label="ダーク・ライトテーマ切り替え">🌙 ダーク</button>
         <button type="button" class="edit-toggle-btn active" id="editModeToggleBtn" style="display: none;">✅ 編集を終了</button>
         <button type="button" class="menu-toggle" id="menuToggleBtn" aria-label="メニューを開く">☰</button>
       </div>
@@ -3157,7 +3149,7 @@
   <!-- ピックアップ・カルーセル（注目スライド） -->
   <section class="section carousel-section" id="featuredCarousel" aria-label="注目ピックアップ">
     <div class="carousel-wrap" id="carouselWrap">
-      <div class="carousel-track" id="carouselTrack" style="transform: translateX(0%);">
+      <div class="carousel-track" id="carouselTrack" style="transform: translateX(-100%);">
           <div class="carousel-slide" data-drop-type="carousel" data-drop-id="0">
             <div class="carousel-slide-body">
               <span class="carousel-kicker">BOOTH</span>
@@ -3190,7 +3182,7 @@
         </div>
       <button type="button" class="carousel-arrow prev" id="carouselPrevBtn" aria-label="前のスライド">‹</button>
       <button type="button" class="carousel-arrow next" id="carouselNextBtn" aria-label="次のスライド">›</button>
-      <div class="carousel-dots" id="carouselDots"><button type="button" class="carousel-dot active" data-slide-dot="0" aria-label="スライド1"></button><button type="button" class="carousel-dot" data-slide-dot="1" aria-label="スライド2"></button><button type="button" class="carousel-dot" data-slide-dot="2" aria-label="スライド3"></button></div>
+      <div class="carousel-dots" id="carouselDots"><button type="button" class="carousel-dot" data-slide-dot="0" aria-label="スライド1"></button><button type="button" class="carousel-dot active" data-slide-dot="1" aria-label="スライド2"></button><button type="button" class="carousel-dot " data-slide-dot="2" aria-label="スライド3"></button></div>
       <div class="carousel-edit-bar">
         <span style="color: var(--accent); font-weight: 800;">✏️ カルーセル編集：</span>
         <button type="button" class="btn btn-outline" style="padding:4px 10px; font-size:12px;" data-edit-slide="0">スライド1を編集</button>
@@ -3217,7 +3209,7 @@
     <div class="section-header">
       <div>
         <h2 class="section-title">🎪 イベント出展・お品書き</h2>
-        <p class="section-subtitle">即売会・展示イベントの参加情報とお品書き画像</p>
+        <p class="section-subtitle">即売会・展示イベントの参加情報とお品書き画像（予定がない時期は全体設定から非表示にできます）</p>
       </div>
       <button type="button" class="collapse-btn" data-collapse-target="eventNotice" aria-expanded="true">▲ 折りたたむ</button>
     </div>
@@ -3226,12 +3218,12 @@
         <div>
           <span class="safuyuke-role">EVENT INFORMATION</span>
           <h3 id="eventTitleDisplay" style="font-size: 22px; font-weight: 800; margin: 6px 0 0; color: var(--text-main);">次回イベント出展・お品書き</h3>
-          <div class="event-countdown-badge" id="eventCountdownDisplay" aria-live="polite"><span>⏳ 開催まであと</span><span class="cd-days">33</span><span>日</span></div>
+          <div class="event-countdown-badge" id="eventCountdownDisplay" aria-live="polite"><span>⏳ 開催まであと</span><span class="cd-days">31</span><span>日</span></div>
           <div class="event-meta-pills">
             <span class="event-meta-pill" id="eventDateDisplay">📅 日時：2027/01/24</span>
             <span class="event-meta-pill" id="eventSpaceDisplay">📍 スペース：東京流通センター(TRC)　K-8</span>
           </div>
-          <p id="eventDescDisplay" style="font-size: 14px; line-height: 1.7; color: var(--text-sub); margin-bottom: 14px;"></p>
+          <p id="eventDescDisplay" style="font-size: 14px; line-height: 1.7; color: var(--text-sub); margin-bottom: 14px;">イベント名・日時・スペース番号・お品書き画像は「⚙️ 編集モード → 🎨 全体設定」から設定できます（画像は右の枠へ直接ドロップでも設定可能）。</p>
           
         </div>
         <div class="event-oshinagaki-box" id="eventImageWrap"><img src="images/img_003.webp" alt="イベントお品書き"></div>
@@ -3329,7 +3321,7 @@
         <input type="text" id="bulkPriceInput" placeholder="例：¥500" aria-label="変更後の値段">
         <button type="button" id="bulkPriceApplyBtn" class="btn btn-primary" style="padding:6px 12px; font-size:13px;">一括変更</button>
         <button type="button" id="undoGoodsBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;" disabled="">↩ 元に戻す (0)</button>
-        <button type="button" id="incompleteFilterBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;">⚠ 未設定チェック (103)</button>
+        <button type="button" id="incompleteFilterBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;">⚠ 未設定チェック (43)</button>
         <button type="button" id="openTabManagerBtn" class="btn btn-outline" style="padding:6px 12px; font-size:13px;">🏷 タブ管理</button>
         <label style="margin-left:auto; font-size:12px;">
           画像圧縮：
@@ -3953,7 +3945,7 @@
   "eventDate": "📅 日時：2027/01/24",
   "eventTargetDate": "2027-01-24",
   "eventSpace": "📍 スペース：東京流通センター(TRC)　K-8",
-  "eventDesc": "",
+  "eventDesc": "イベント名・日時・スペース番号・お品書き画像は「⚙️ 編集モード → 🎨 全体設定」から設定できます（画像は右の枠へ直接ドロップでも設定可能）。",
   "eventImageUrl": "images/img_003.webp",
   "carouselEnabled": true,
   "carouselSlides": [
@@ -4007,7 +3999,7 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCS4RJbro6Cz4kLjCWUMMMkQ",
     "xUrl": "https://x.com/sousaka_shahuyu",
     "color": "",
-    "imageUrl": "images/img_014.webp"
+    "imageUrl": "images/img_008.webp"
   },
   {
     "id": "kb_02",
@@ -4018,7 +4010,7 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCs7mGll3ghZWXCYGU4o-ijg",
     "xUrl": "https://x.com/torakura_gulf",
     "color": "",
-    "imageUrl": "images/img_015.webp"
+    "imageUrl": "images/img_009.webp"
   },
   {
     "id": "kb_03",
@@ -4029,7 +4021,7 @@
     "youtubeUrl": "https://www.youtube.com/@%E7%8B%BC%E5%A4%AB%E5%A4%AB%E3%81%AE%E3%82%BB%E3%83%95%E3%82%A3%E3%82%AC%E3%83%AB%E3%83%AB",
     "xUrl": "https://x.com/sefirio",
     "color": "",
-    "imageUrl": "images/img_016.webp"
+    "imageUrl": "images/img_010.webp"
   },
   {
     "id": "kb_04",
@@ -4040,7 +4032,7 @@
     "youtubeUrl": "https://www.youtube.com/@%E7%8B%BC%E5%A4%AB%E5%A4%AB%E3%81%AE%E3%82%BB%E3%83%95%E3%82%A3%E3%82%AC%E3%83%AB%E3%83%AB",
     "xUrl": "https://x.com/RAIONGARURU",
     "color": "",
-    "imageUrl": "images/img_017.webp"
+    "imageUrl": "images/img_011.webp"
   },
   {
     "id": "kb_05",
@@ -4048,7 +4040,7 @@
     "ruby": "",
     "role": "工房メンバー",
     "bio": "さふがる工房メンバー",
-    "imageUrl": "images/img_018.webp",
+    "imageUrl": "images/img_012.webp",
     "youtubeUrl": "https://www.youtube.com/@%E5%B0%8F%E6%86%A9%E3%83%8E%E3%82%A2",
     "xUrl": "https://x.com/koyasumi_noah3"
   },
@@ -4061,7 +4053,7 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCjQTcMAStTO8cSIjbLp3kuw",
     "xUrl": "https://x.com/Yaki_Arts",
     "color": "",
-    "imageUrl": "images/img_019.webp"
+    "imageUrl": "images/img_013.webp"
   },
   {
     "id": "kb_07",
@@ -4069,7 +4061,7 @@
     "ruby": "",
     "role": "工房メンバー",
     "bio": "さふがる工房メンバー",
-    "imageUrl": "images/img_020.webp",
+    "imageUrl": "images/img_014.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%86%8A%E7%94%B0%E3%83%AD%E3%83%83%E3%82%AF",
     "xUrl": "https://x.com/sirokuma_rock"
   }
@@ -4085,7 +4077,7 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCS4RJbro6Cz4kLjCWUMMMkQ",
     "xUrl": "https://x.com/sousaka_shahuyu",
     "color": "",
-    "imageUrl": "images/img_014.webp"
+    "imageUrl": "images/img_008.webp"
   },
   {
     "id": "sk_02",
@@ -4096,7 +4088,7 @@
     "youtubeUrl": "https://www.youtube.com/channel/UCs7mGll3ghZWXCYGU4o-ijg",
     "xUrl": "https://x.com/torakura_gulf",
     "color": "",
-    "imageUrl": "images/img_015.webp"
+    "imageUrl": "images/img_009.webp"
   },
   {
     "id": "sk_03",
@@ -4104,7 +4096,7 @@
     "ruby": "",
     "role": "次男",
     "bio": "さふゆ家 次男",
-    "imageUrl": "images/img_021.webp",
+    "imageUrl": "images/img_015.webp",
     "youtubeUrl": "https://www.youtube.com/@KagamiMay",
     "xUrl": "https://x.com/KagamiMay"
   },
@@ -4114,7 +4106,7 @@
     "ruby": "",
     "role": "三男",
     "bio": "さふゆ家 三男",
-    "imageUrl": "images/img_022.webp",
+    "imageUrl": "images/img_016.webp",
     "youtubeUrl": "https://www.youtube.com/@%E9%AB%99%E5%B3%B6%E3%81%9D%E3%82%89",
     "xUrl": "https://x.com/TakashimaSora"
   },
@@ -4127,7 +4119,7 @@
     "youtubeUrl": "https://www.youtube.com/@ss-u6399",
     "xUrl": "https://x.com/ofsst7",
     "color": "",
-    "imageUrl": "images/img_023.webp"
+    "imageUrl": "images/img_017.webp"
   },
   {
     "id": "sk_06",
@@ -4138,7 +4130,7 @@
     "youtubeUrl": "https://www.youtube.com/@%E7%8B%BC%E5%A4%AB%E5%A4%AB%E3%81%AE%E3%82%BB%E3%83%95%E3%82%A3%E3%82%AC%E3%83%AB%E3%83%AB",
     "xUrl": "https://x.com/sefirio",
     "color": "",
-    "imageUrl": "images/img_016.webp"
+    "imageUrl": "images/img_010.webp"
   },
   {
     "id": "sk_07",
@@ -4149,7 +4141,7 @@
     "youtubeUrl": "https://www.youtube.com/@%E7%8B%BC%E5%A4%AB%E5%A4%AB%E3%81%AE%E3%82%BB%E3%83%95%E3%82%A3%E3%82%AC%E3%83%AB%E3%83%AB",
     "xUrl": "https://x.com/RAIONGARURU",
     "color": "",
-    "imageUrl": "images/img_017.webp"
+    "imageUrl": "images/img_011.webp"
   },
   {
     "id": "sk_08",
@@ -4160,7 +4152,7 @@
     "youtubeUrl": "https://www.youtube.com/@%E3%83%9E%E3%83%AB%E7%88%BAch",
     "xUrl": "https://x.com/Marth_G_Chan",
     "color": "",
-    "imageUrl": "images/img_011.webp"
+    "imageUrl": "images/img_018.webp"
   },
   {
     "id": "sk_09",
@@ -4171,7 +4163,7 @@
     "youtubeUrl": "https://www.youtube.com/@%E3%82%A2%E3%82%AB%E3%82%A4%E3%82%BB%E3%82%A4%E3%82%B8",
     "xUrl": "https://x.com/Akai_Seiji",
     "color": "",
-    "imageUrl": "images/img_024.webp"
+    "imageUrl": "images/img_019.webp"
   },
   {
     "id": "sk_10",
@@ -4179,7 +4171,7 @@
     "ruby": "",
     "role": "九男",
     "bio": "さふゆ家 九男",
-    "imageUrl": "images/img_025.webp",
+    "imageUrl": "images/img_020.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%8B%90%E7%84%9C%E5%AE%AE%E3%81%BF%E3%81%A3%E3%81%A1%E3%83%BC",
     "xUrl": "https://x.com/kokomiya_mitchy"
   },
@@ -4189,7 +4181,7 @@
     "ruby": "",
     "role": "十男",
     "bio": "さふゆ家 十男",
-    "imageUrl": "images/img_026.webp",
+    "imageUrl": "images/img_021.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%86%8A%E7%94%B0%E3%83%AD%E3%83%83%E3%82%AF",
     "xUrl": "https://x.com/sirokuma_rock"
   }
@@ -4202,7 +4194,7 @@
     "ruby": "",
     "group": "さふゆ家",
     "bio": "さふゆ家・さふがる工房の主催。3Dモデリングやレザークラフト・ハンドメイドグッズ制作、ラジオ配信などで活動中。",
-    "imageUrl": "images/img_027.webp",
+    "imageUrl": "images/img_022.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCS4RJbro6Cz4kLjCWUMMMkQ",
     "xUrl": "https://x.com/sousaka_shahuyu",
     "tags": [
@@ -4217,7 +4209,7 @@
     "ruby": "",
     "group": "さふゆ家",
     "bio": "さふゆ家メンバー",
-    "imageUrl": "images/img_028.webp",
+    "imageUrl": "images/img_023.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCs7mGll3ghZWXCYGU4o-ijg",
     "xUrl": "https://x.com/torakura_gulf",
     "tags": [
@@ -4232,7 +4224,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_029.webp",
+    "imageUrl": "images/img_024.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%BF%A0%E6%B5%9C%E3%83%AA%E3%83%97%E3%83%AB",
     "xUrl": "https://x.com/ripul_suihama",
     "tags": [
@@ -4246,7 +4238,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_030.webp",
+    "imageUrl": "images/img_025.webp",
     "youtubeUrl": "https://www.youtube.com/@shioriya_senta",
     "xUrl": "https://x.com/Shioriya_Senta",
     "tags": [
@@ -4260,7 +4252,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_031.webp",
+    "imageUrl": "images/img_026.webp",
     "youtubeUrl": "https://www.youtube.com/@Hinata_Tokito",
     "xUrl": "https://x.com/H1nata_Tokito",
     "tags": [
@@ -4274,7 +4266,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_032.webp",
+    "imageUrl": "images/img_027.webp",
     "youtubeUrl": "https://www.youtube.com/@sumitane_koyuki",
     "xUrl": "https://x.com/sumitane_koyuki",
     "tags": [
@@ -4288,7 +4280,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_033.webp",
+    "imageUrl": "images/img_028.webp",
     "youtubeUrl": "https://www.youtube.com/@Wakaba_Hyoga",
     "xUrl": "https://x.com/Wakaba_Hyoga",
     "tags": [
@@ -4302,7 +4294,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_034.webp",
+    "imageUrl": "images/img_029.webp",
     "youtubeUrl": "https://www.youtube.com/@oonami46",
     "xUrl": "https://x.com/OONAMI_GAROU",
     "tags": [
@@ -4316,7 +4308,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_035.webp",
+    "imageUrl": "images/img_030.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCQX7tWdGNWtd4l8wB4V9w0A",
     "xUrl": "https://x.com/goroppe",
     "tags": [
@@ -4330,7 +4322,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_036.webp",
+    "imageUrl": "images/img_031.webp",
     "youtubeUrl": "https://www.youtube.com/@tmk_otoduki",
     "xUrl": "https://x.com/racc00n_tmk",
     "tags": [
@@ -4350,7 +4342,7 @@
     "bio": "さふがる工房参加メンバー",
     "youtubeUrl": "https://www.youtube.com/@Fukuroku-Izuki",
     "xUrl": "https://x.com/fukuroku_RT",
-    "imageUrl": "images/img_037.webp"
+    "imageUrl": "images/img_032.webp"
   },
   {
     "id": "c_12",
@@ -4358,7 +4350,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_038.webp",
+    "imageUrl": "images/img_033.webp",
     "youtubeUrl": "https://www.youtube.com/@Benibayashi461",
     "xUrl": "https://x.com/Benibayashi461",
     "tags": [
@@ -4372,7 +4364,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_039.webp",
+    "imageUrl": "images/img_034.webp",
     "youtubeUrl": "https://www.youtube.com/@Inukai_Kenya",
     "xUrl": "https://x.com/Inukai_Kenya",
     "tags": [
@@ -4386,7 +4378,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_013.webp",
+    "imageUrl": "images/img_035.webp",
     "youtubeUrl": "https://www.youtube.com/@HoshineYu",
     "xUrl": "https://x.com/hosineyuu_V",
     "tags": [
@@ -4400,7 +4392,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_040.webp",
+    "imageUrl": "images/img_036.webp",
     "youtubeUrl": "https://www.twitch.tv/useless_grizzly",
     "xUrl": "https://x.com/useless_grizzly",
     "tags": [
@@ -4414,7 +4406,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_041.webp",
+    "imageUrl": "images/img_037.webp",
     "youtubeUrl": "https://www.youtube.com/@kagemiyasaika",
     "xUrl": "https://x.com/Kagemiya_Saika",
     "tags": [
@@ -4428,7 +4420,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_042.webp",
+    "imageUrl": "images/img_038.webp",
     "youtubeUrl": "https://www.youtube.com/@shimizu_alm",
     "xUrl": "https://x.com/Shimizu_alm",
     "tags": [
@@ -4442,7 +4434,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_043.webp",
+    "imageUrl": "images/img_039.webp",
     "youtubeUrl": "https://www.youtube.com/@%E5%8C%96%E3%81%91%E7%8C%AB%E3%82%B1%E3%83%A2V",
     "xUrl": "https://x.com/_bakeneeko",
     "tags": [
@@ -4456,7 +4448,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_044.webp",
+    "imageUrl": "images/img_040.webp",
     "youtubeUrl": "https://www.youtube.com/@kaoru_utakata",
     "xUrl": "https://x.com/kaoru_utakata",
     "tags": [
@@ -4470,7 +4462,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_045.webp",
+    "imageUrl": "images/img_041.webp",
     "youtubeUrl": "https://www.youtube.com/@Sora-Inumaki",
     "xUrl": "https://x.com/SoraPMT",
     "tags": [
@@ -4484,7 +4476,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_046.webp",
+    "imageUrl": "images/img_042.webp",
     "youtubeUrl": "https://www.youtube.com/@kuroishion",
     "xUrl": "https://x.com/kuroi_shion",
     "tags": [
@@ -4498,7 +4490,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_047.webp",
+    "imageUrl": "images/img_043.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCE3U_ne2ck72Yrx68usHzdg",
     "xUrl": "https://x.com/1nose_ka1",
     "tags": [
@@ -4512,7 +4504,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_048.webp",
+    "imageUrl": "images/img_044.webp",
     "youtubeUrl": "https://www.youtube.com/@%E6%9C%88%E5%85%83%E6%8B%93%E7%8B%BC",
     "xUrl": "https://x.com/tukimoto_takuro",
     "tags": [
@@ -4526,7 +4518,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_049.webp",
+    "imageUrl": "images/img_045.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%99%BD%E6%B3%A2%E3%82%89%E3%81%84%E3%81%A8",
     "xUrl": "https://x.com/Shiranami_Light",
     "tags": [
@@ -4540,7 +4532,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_050.webp",
+    "imageUrl": "images/img_046.webp",
     "youtubeUrl": "https://www.youtube.com/@yuyu_shirakura",
     "xUrl": "https://x.com/yuyu_shirakura",
     "tags": [
@@ -4554,7 +4546,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_051.webp",
+    "imageUrl": "images/img_047.webp",
     "youtubeUrl": "https://www.youtube.com/@ark.h.glacier",
     "xUrl": "https://x.com/ark_h_glacier",
     "tags": [
@@ -4568,7 +4560,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_052.webp",
+    "imageUrl": "images/img_048.webp",
     "youtubeUrl": "https://www.youtube.com/@%E8%91%89%E6%9C%88%E8%93%AE_0061",
     "xUrl": "https://x.com/ren_0061",
     "tags": [
@@ -4582,7 +4574,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_053.webp",
+    "imageUrl": "images/img_049.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCMP6iopC-ubj1rKAvszUuBQ",
     "xUrl": "https://x.com/kawagaku_glumm",
     "tags": [
@@ -4596,7 +4588,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_054.webp",
+    "imageUrl": "images/img_050.webp",
     "youtubeUrl": "https://www.youtube.com/@KagamiMay",
     "xUrl": "https://x.com/KagamiMay",
     "tags": [
@@ -4611,7 +4603,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_055.webp",
+    "imageUrl": "images/img_051.webp",
     "youtubeUrl": "https://www.youtube.com/@%E9%AB%99%E5%B3%B6%E3%81%9D%E3%82%89",
     "xUrl": "https://x.com/TakashimaSora",
     "tags": [
@@ -4632,7 +4624,7 @@
     "bio": "さふがる工房参加メンバー",
     "youtubeUrl": "https://www.youtube.com/@%E6%B4%A5%E4%B9%85%E4%BA%95%E3%83%A9%E3%83%B3%E3%83%86",
     "xUrl": "https://x.com/Lante_Tsukui",
-    "imageUrl": "images/img_056.webp"
+    "imageUrl": "images/img_052.webp"
   },
   {
     "id": "c_33",
@@ -4640,7 +4632,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_057.webp",
+    "imageUrl": "images/img_053.webp",
     "youtubeUrl": "https://www.youtube.com/@hyouki_hiromu",
     "xUrl": "https://x.com/hyouki_hiromu",
     "tags": [
@@ -4654,7 +4646,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_058.webp",
+    "imageUrl": "images/img_054.webp",
     "youtubeUrl": "https://www.youtube.com/@%E8%B5%A4%E5%B0%BE%E3%81%B2%E3%82%8D%E3%81%8D",
     "xUrl": "https://x.com/akao_hiroki_",
     "tags": [
@@ -4668,7 +4660,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_059.webp",
+    "imageUrl": "images/img_055.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%A9%B6%E9%AD%94%E4%B9%8B%E3%83%AB%E3%82%A6",
     "xUrl": "https://x.com/kumano_ruu",
     "tags": [
@@ -4682,7 +4674,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_060.webp",
+    "imageUrl": "images/img_056.webp",
     "youtubeUrl": "https://www.youtube.com/@Ikuto_Tenryo",
     "xUrl": "https://x.com/Ikuto_Tenryo",
     "tags": [
@@ -4696,7 +4688,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_061.webp",
+    "imageUrl": "images/img_057.webp",
     "youtubeUrl": "https://www.youtube.com/@ss-u6399",
     "xUrl": "https://x.com/ofsst7",
     "tags": [
@@ -4711,7 +4703,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_062.webp",
+    "imageUrl": "images/img_058.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%8B%BC%E5%A4%AB%E5%A4%AB%E3%81%AE%E3%82%BB%E3%83%95%E3%82%A3%E3%82%AC%E3%83%AB%E3%83%AB",
     "xUrl": "https://x.com/sefirio",
     "tags": [
@@ -4726,7 +4718,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_063.webp",
+    "imageUrl": "images/img_059.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%8B%BC%E5%A4%AB%E5%A4%AB%E3%81%AE%E3%82%BB%E3%83%95%E3%82%A3%E3%82%AC%E3%83%AB%E3%83%AB",
     "xUrl": "https://x.com/RAIONGARURU",
     "tags": [
@@ -4746,9 +4738,9 @@
       "けものVTuber"
     ],
     "bio": "さふがる工房参加メンバー",
-    "youtubeUrl": "https://www.youtube.com/@%E3%83%9E%E3%83%AB%E7%88%BAch",
+    "youtubeUrl": "https://www.youtube.com/@linuseswalt",
     "xUrl": "https://x.com/Marth_G_Chan",
-    "imageUrl": "images/img_010.webp"
+    "imageUrl": "images/img_060.webp"
   },
   {
     "id": "c_42",
@@ -4756,7 +4748,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_064.webp",
+    "imageUrl": "images/img_061.webp",
     "youtubeUrl": "https://youtube.com/channel/UCjQTcMAStTO8cSIjbLp3kuw?si=aOUUVjzhHOuHk4i8",
     "xUrl": "https://x.com/Yaki_Arts",
     "tags": [
@@ -4770,7 +4762,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_065.webp",
+    "imageUrl": "images/img_062.webp",
     "youtubeUrl": "https://www.youtube.com/@otoha_minamo",
     "xUrl": "https://x.com/sakura_otoha",
     "tags": [
@@ -4784,7 +4776,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_066.webp",
+    "imageUrl": "images/img_063.webp",
     "youtubeUrl": "https://www.youtube.com/@KuroganeHaku51",
     "xUrl": "https://x.com/KuroganeHaku51",
     "tags": [
@@ -4798,7 +4790,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_067.webp",
+    "imageUrl": "images/img_064.webp",
     "youtubeUrl": "https://www.youtube.com/@una23zuki",
     "xUrl": "https://x.com/una23zuki",
     "tags": [
@@ -4812,7 +4804,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_068.webp",
+    "imageUrl": "images/img_065.webp",
     "youtubeUrl": "https://www.youtube.com/@Kurou-Kakeru",
     "xUrl": "https://x.com/kurou_kakeru_",
     "tags": [
@@ -4826,7 +4818,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_069.webp",
+    "imageUrl": "images/img_066.webp",
     "youtubeUrl": "https://www.youtube.com/@ARES_KemoV",
     "xUrl": "https://x.com/ARES_KemoV",
     "tags": [
@@ -4840,7 +4832,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_070.webp",
+    "imageUrl": "images/img_067.webp",
     "youtubeUrl": "https://www.youtube.com/@NumeGekoLife",
     "xUrl": "https://x.com/numegekolife",
     "tags": [
@@ -4854,7 +4846,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_071.webp",
+    "imageUrl": "images/img_068.webp",
     "youtubeUrl": "https://www.youtube.com/@NumeGekoLife",
     "xUrl": "https://x.com/Geko_wanko",
     "tags": [
@@ -4868,7 +4860,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_072.webp",
+    "imageUrl": "images/img_069.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UChbBm03hQpSBYzWpak60e2A",
     "xUrl": "https://x.com/V_AmamiRouga",
     "tags": [
@@ -4882,7 +4874,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_073.webp",
+    "imageUrl": "images/img_070.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCfWl4GT5dxKhm_DWSlmbeAA",
     "xUrl": "https://x.com/Yozora_yuuki_",
     "tags": [
@@ -4896,7 +4888,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_074.webp",
+    "imageUrl": "images/img_071.webp",
     "youtubeUrl": "https://www.youtube.com/@%E5%B0%8F%E6%86%A9%E3%83%8E%E3%82%A2",
     "xUrl": "https://x.com/koyasumi_noah3",
     "tags": [
@@ -4910,7 +4902,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_075.webp",
+    "imageUrl": "images/img_072.webp",
     "youtubeUrl": "https://www.youtube.com/@haro_tsukuyomi",
     "xUrl": "https://x.com/Haro_Tsukuyomi",
     "tags": [
@@ -4924,7 +4916,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_076.webp",
+    "imageUrl": "images/img_073.webp",
     "youtubeUrl": "https://www.youtube.com/@%E5%8D%81%E5%85%AD%E5%A4%9C%E3%83%AC%E3%82%B4%E3%82%B7",
     "xUrl": "https://x.com/izayoi_Legoshi",
     "tags": [
@@ -4938,7 +4930,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_077.webp",
+    "imageUrl": "images/img_074.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCzns03vHW7Nu1IzIEMmyFIg",
     "xUrl": "https://x.com/kotokoto_Wreath",
     "tags": [
@@ -4952,7 +4944,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_078.webp",
+    "imageUrl": "images/img_075.webp",
     "youtubeUrl": "https://www.youtube.com/@gaburukarou",
     "xUrl": "https://x.com/gaburukarou",
     "tags": [
@@ -4966,7 +4958,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_079.webp",
+    "imageUrl": "images/img_076.webp",
     "youtubeUrl": "https://www.youtube.com/@YumikageFreddy",
     "xUrl": "https://x.com/YumikageFreddy",
     "tags": [
@@ -4980,7 +4972,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_080.webp",
+    "imageUrl": "images/img_077.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UC6fxTHYct1JJSPvVt22cAIg",
     "xUrl": "https://x.com/576v_channel",
     "tags": [
@@ -4994,7 +4986,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_081.webp",
+    "imageUrl": "images/img_078.webp",
     "youtubeUrl": "https://www.youtube.com/@%E5%90%BE%E7%9C%9F%E7%A5%9E%E3%83%A8%E3%82%B7",
     "xUrl": "https://x.com/amagamiyoshi",
     "tags": [
@@ -5008,7 +5000,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_082.webp",
+    "imageUrl": "images/img_079.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCog7e4vjem3GZnm0lugC0UA",
     "xUrl": "https://x.com/schaden_42",
     "tags": [
@@ -5022,7 +5014,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_083.webp",
+    "imageUrl": "images/img_080.webp",
     "youtubeUrl": "https://www.youtube.com/@%E3%82%A2%E3%82%AB%E3%82%A4%E3%82%BB%E3%82%A4%E3%82%B8",
     "xUrl": "https://x.com/Akai_Seiji",
     "tags": [
@@ -5037,7 +5029,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房参加メンバー",
-    "imageUrl": "images/img_084.webp",
+    "imageUrl": "images/img_081.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%86%8A%E7%94%B0%E3%83%AD%E3%83%83%E3%82%AF",
     "xUrl": "https://x.com/sirokuma_rock",
     "tags": [
@@ -5052,7 +5044,7 @@
     "ruby": "",
     "group": "さふがる工房",
     "bio": "さふがる工房 参加VTuber",
-    "imageUrl": "images/img_085.webp",
+    "imageUrl": "images/img_082.webp",
     "youtubeUrl": "https://www.youtube.com/channel/UCb4_LFZIakqqo9TKHdMzvYQ",
     "xUrl": "https://x.com/ChukenWACHAkou",
     "tags": [
@@ -5072,7 +5064,7 @@
     "bio": "さふがる工房 参加VTuber",
     "youtubeUrl": "https://www.youtube.com/@Ginko_Ullr",
     "xUrl": "https://x.com/Ginko_Ullr",
-    "imageUrl": "images/img_086.webp"
+    "imageUrl": "images/img_083.webp"
   },
   {
     "id": "c_new_mitchy",
@@ -5080,7 +5072,7 @@
     "ruby": "",
     "group": "さふゆ家",
     "bio": "さふゆ家 / さふがる工房 参加VTuber",
-    "imageUrl": "images/img_087.webp",
+    "imageUrl": "images/img_084.webp",
     "youtubeUrl": "https://www.youtube.com/@%E7%8B%90%E7%84%9C%E5%AE%AE%E3%81%BF%E3%81%A3%E3%81%A1%E3%83%BC",
     "xUrl": "https://x.com/kokomiya_mitchy",
     "tags": [
@@ -5166,8 +5158,8 @@
     "id": "g_1797517457299",
     "title": "がおがおアイコンシリーズ　虎来楽がるふ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_02",
-    "characterName": "虎来楽がるふ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5175,15 +5167,63 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
-    "imageUrl": "images/img_088.webp",
+    "imageUrl": "images/img_085.webp",
     "imageUrl2": ""
   },
   {
     "id": "g_1797518077351_744",
     "title": "がおがおアイコンシリーズ　紅林夜一2",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_12",
-    "characterName": "紅林夜一",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
+    "spec": "",
+    "tags": [
+      "がおがおアイコンシリーズ"
+    ],
+    "badge": "NEW",
+    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
+    "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
+    "imageUrl": "images/img_086.webp",
+    "imageUrl2": ""
+  },
+  {
+    "id": "g_1797518054767_383",
+    "title": "がおがおアイコンシリーズ　紅林夜一",
+    "category": "がおがおアイコンシリーズ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
+    "spec": "",
+    "tags": [
+      "がおがおアイコンシリーズ"
+    ],
+    "badge": "NEW",
+    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
+    "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
+    "imageUrl": "images/img_087.webp",
+    "imageUrl2": ""
+  },
+  {
+    "id": "g_1797518043119_732",
+    "title": "がおがおアイコンシリーズ　氷輝 ひろむ2",
+    "category": "がおがおアイコンシリーズ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
+    "spec": "",
+    "tags": [
+      "がおがおアイコンシリーズ"
+    ],
+    "badge": "NEW",
+    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
+    "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
+    "imageUrl": "images/img_088.webp",
+    "imageUrl2": ""
+  },
+  {
+    "id": "g_1797518041687_12",
+    "title": "がおがおアイコンシリーズ　氷輝 ひろむ",
+    "category": "がおがおアイコンシリーズ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5195,11 +5235,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797518054767_383",
-    "title": "がおがおアイコンシリーズ　紅林夜一",
+    "id": "g_1797518041279_318",
+    "title": "がおがおアイコンシリーズ　赤井セイジ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_12",
-    "characterName": "紅林夜一",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5211,59 +5251,59 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797518043119_732",
-    "title": "がおがおアイコンシリーズ　氷輝 ひろむ2",
+    "id": "g_1797518040935_576",
+    "title": "がおがおアイコンシリーズ　マル爺",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_33",
-    "characterName": "氷輝ひろむ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
     ],
-    "badge": "NEW",
+    "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
     "imageUrl": "images/img_091.webp",
     "imageUrl2": ""
   },
   {
-    "id": "g_1797518041687_12",
-    "title": "がおがおアイコンシリーズ　氷輝 ひろむ",
+    "id": "g_1797517998367_392",
+    "title": "がおがおアイコンシリーズ　虎闇ガルフ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_33",
-    "characterName": "氷輝ひろむ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
     ],
-    "badge": "NEW",
+    "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
     "imageUrl": "images/img_092.webp",
     "imageUrl2": ""
   },
   {
-    "id": "g_1797518041279_318",
-    "title": "がおがおアイコンシリーズ　赤井セイジ",
+    "id": "g_1797517997847_621",
+    "title": "がおがおアイコンシリーズ　雷音ガルル",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_61",
-    "characterName": "赤井セイジ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
     ],
-    "badge": "NEW",
+    "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
     "imageUrl": "images/img_093.webp",
     "imageUrl2": ""
   },
   {
-    "id": "g_1797518040935_576",
-    "title": "がおがおアイコンシリーズ　マル爺",
+    "id": "g_1797517997422_369",
+    "title": "がおがおアイコンシリーズ　宮鐘セフィリオ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_41",
-    "characterName": "マルス・サムスクィード（マル爺）",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5275,11 +5315,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797517998367_392",
-    "title": "がおがおアイコンシリーズ　虎闇ガルフ",
+    "id": "g_1797517996864_137",
+    "title": "がおがおアイコンシリーズ　天宮涼",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_torayami_garufu",
-    "characterName": "虎闇ガルフ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5291,11 +5331,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797517997847_621",
-    "title": "がおがおアイコンシリーズ　雷音ガルル",
+    "id": "g_1797517996399_95",
+    "title": "がおがおアイコンシリーズ　髙島そら",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_40",
-    "characterName": "雷音ガルル",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5307,11 +5347,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797517997422_369",
-    "title": "がおがおアイコンシリーズ　宮鐘セフィリオ",
+    "id": "g_1797517996032_934",
+    "title": "がおがおアイコンシリーズ　加賀見メイ",
     "category": "がおがおアイコンシリーズ",
-    "characterId": "c_39",
-    "characterName": "宮鐘セフィリオ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "がおがおアイコンシリーズ"
@@ -5320,54 +5360,6 @@
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
     "imageUrl": "images/img_097.webp",
-    "imageUrl2": ""
-  },
-  {
-    "id": "g_1797517996864_137",
-    "title": "がおがおアイコンシリーズ　天宮涼",
-    "category": "がおがおアイコンシリーズ",
-    "characterId": "c_38",
-    "characterName": "天宮涼",
-    "spec": "",
-    "tags": [
-      "がおがおアイコンシリーズ"
-    ],
-    "badge": "",
-    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
-    "imageUrl": "images/img_098.webp",
-    "imageUrl2": ""
-  },
-  {
-    "id": "g_1797517996399_95",
-    "title": "がおがおアイコンシリーズ　髙島そら",
-    "category": "がおがおアイコンシリーズ",
-    "characterId": "c_31",
-    "characterName": "髙島そら",
-    "spec": "",
-    "tags": [
-      "がおがおアイコンシリーズ"
-    ],
-    "badge": "",
-    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
-    "imageUrl": "images/img_099.webp",
-    "imageUrl2": ""
-  },
-  {
-    "id": "g_1797517996032_934",
-    "title": "がおがおアイコンシリーズ　加賀見メイ",
-    "category": "がおがおアイコンシリーズ",
-    "characterId": "c_30",
-    "characterName": "加賀見メイ",
-    "spec": "",
-    "tags": [
-      "がおがおアイコンシリーズ"
-    ],
-    "badge": "",
-    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
-    "imageUrl": "images/img_100.webp",
     "imageUrl2": ""
   },
   {
@@ -5383,15 +5375,15 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7901285",
-    "imageUrl": "images/img_101.webp",
+    "imageUrl": "images/img_098.webp",
     "imageUrl2": ""
   },
   {
     "id": "g_1797517353058_63",
     "title": "おもしろイモンコレクション　赤井セイジ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_61",
-    "characterName": "赤井セイジ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5399,15 +5391,63 @@
     "badge": "NEW",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
-    "imageUrl": "images/img_102.webp",
+    "imageUrl": "images/img_099.webp",
     "imageUrl2": ""
   },
   {
     "id": "g_1797517102057_967",
     "title": "おもしろイモンコレクション　狗狼カケル",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_46",
-    "characterName": "狗狼カケル",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
+    "spec": "",
+    "tags": [
+      "おもしろいもんコレクション"
+    ],
+    "badge": "",
+    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
+    "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
+    "imageUrl": "images/img_100.webp",
+    "imageUrl2": ""
+  },
+  {
+    "id": "g_1797517096839_896",
+    "title": "おもしろイモンコレクション　熊田ロック",
+    "category": "おもしろいもんコレクション",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
+    "spec": "",
+    "tags": [
+      "おもしろいもんコレクション"
+    ],
+    "badge": "NEW",
+    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
+    "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
+    "imageUrl": "images/img_101.webp",
+    "imageUrl2": ""
+  },
+  {
+    "id": "g_1797517084536_700",
+    "title": "おもしろイモンコレクション　音月たまき",
+    "category": "おもしろいもんコレクション",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
+    "spec": "",
+    "tags": [
+      "おもしろいもんコレクション"
+    ],
+    "badge": "",
+    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
+    "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
+    "imageUrl": "images/img_102.webp",
+    "imageUrl2": ""
+  },
+  {
+    "id": "g_1797516446640_662",
+    "title": "おもしろイモンコレクション　白波 らいと",
+    "category": "おもしろいもんコレクション",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5419,27 +5459,27 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797517096839_896",
-    "title": "おもしろイモンコレクション　熊田ロック",
+    "id": "g_1797516434968_475",
+    "title": "おもしろイモンコレクション　化け猫",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_62",
-    "characterName": "熊田ロック",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
     ],
-    "badge": "NEW",
+    "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
     "imageUrl": "images/img_104.webp",
     "imageUrl2": ""
   },
   {
-    "id": "g_1797517084536_700",
-    "title": "おもしろイモンコレクション　音月たまき",
+    "id": "g_1797516434172_874",
+    "title": "おもしろイモンコレクション　天魅 狼牙",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_10",
-    "characterName": "音月たまき",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5451,11 +5491,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516446640_662",
-    "title": "おもしろイモンコレクション　白波 らいと",
+    "id": "g_1797516433737_581",
+    "title": "おもしろイモンコレクション　雷音ガルル",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_25",
-    "characterName": "白波らいと",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5467,11 +5507,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516434968_475",
-    "title": "おもしろイモンコレクション　化け猫",
+    "id": "g_1797516418832_591",
+    "title": "おもしろイモンコレクション　猪頭㐂福禄",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_18",
-    "characterName": "化け猫",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5483,11 +5523,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516434172_874",
-    "title": "おもしろイモンコレクション　天魅 狼牙",
+    "id": "g_1797516418307_581",
+    "title": "おもしろイモンコレクション　大浪牙狼",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_50",
-    "characterName": "天魅 狼牙",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5499,11 +5539,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516433737_581",
-    "title": "おもしろイモンコレクション　雷音ガルル",
+    "id": "g_1797516417800_384",
+    "title": "おもしろイモンコレクション　黒鋼ハク",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_40",
-    "characterName": "雷音ガルル",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5515,11 +5555,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516418832_591",
-    "title": "おもしろイモンコレクション　猪頭㐂福禄",
+    "id": "g_1797516417343_313",
+    "title": "おもしろイモンコレクション　若葉ヒョウガ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_11",
-    "characterName": "猪頭㐂福禄",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5531,11 +5571,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516418307_581",
-    "title": "おもしろイモンコレクション　大浪牙狼",
+    "id": "g_1797516416938_302",
+    "title": "おもしろイモンコレクション　マル爺",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_08",
-    "characterName": "大浪牙狼",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5547,11 +5587,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516417800_384",
-    "title": "おもしろイモンコレクション　黒鋼ハク",
+    "id": "g_1797516416524_965",
+    "title": "おもしろイモンコレクション　白黒悠遊",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_44",
-    "characterName": "黒鋼ハク",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5563,11 +5603,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516417343_313",
-    "title": "おもしろイモンコレクション　若葉ヒョウガ",
+    "id": "g_1797516416111_77",
+    "title": "おもしろイモンコレクション　宮鐘セフィリオ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_07",
-    "characterName": "若葉ヒョウガ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5579,11 +5619,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516416938_302",
-    "title": "おもしろイモンコレクション　マル爺",
+    "id": "g_1797516393311_915",
+    "title": "おもしろイモンコレクション　兎奈ふみづき",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_41",
-    "characterName": "マルス・サムスクィード（マル爺）",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5595,11 +5635,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516416524_965",
-    "title": "おもしろイモンコレクション　白黒悠遊",
+    "id": "g_1797516392784_9",
+    "title": "おもしろイモンコレクション　氷輝 ひろむ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_26",
-    "characterName": "白黒悠遊",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5611,11 +5651,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516416111_77",
-    "title": "おもしろイモンコレクション　宮鐘セフィリオ",
+    "id": "g_1797516392296_851",
+    "title": "おもしろイモンコレクション　天魅 狼牙",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_39",
-    "characterName": "宮鐘セフィリオ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5627,11 +5667,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516393311_915",
-    "title": "おもしろイモンコレクション　兎奈ふみづき",
+    "id": "g_1797516391759_531",
+    "title": "おもしろイモンコレクション　髙島そら",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_45",
-    "characterName": "兎奈ふみづき",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5643,11 +5683,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516392784_9",
-    "title": "おもしろイモンコレクション　氷輝 ひろむ",
+    "id": "g_1797516391324_231",
+    "title": "おもしろイモンコレクション　天宮涼",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_33",
-    "characterName": "氷輝ひろむ",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5659,11 +5699,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516392296_851",
-    "title": "おもしろイモンコレクション　天魅 狼牙",
+    "id": "g_1797516390857_304",
+    "title": "おもしろイモンコレクション　翠浜 リプル",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_50",
-    "characterName": "天魅 狼牙",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5675,11 +5715,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516391759_531",
-    "title": "おもしろイモンコレクション　髙島そら",
+    "id": "g_1797516390038_885",
+    "title": "おもしろイモンコレクション　加賀見メイ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_31",
-    "characterName": "髙島そら",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5691,11 +5731,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516391324_231",
-    "title": "おもしろイモンコレクション　天宮涼",
+    "id": "g_1797516363656_292",
+    "title": "おもしろイモンコレクション　虎闇ガルフ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_38",
-    "characterName": "天宮涼",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5707,11 +5747,11 @@
     "imageUrl2": ""
   },
   {
-    "id": "g_1797516390857_304",
-    "title": "おもしろイモンコレクション　翠浜 リプル",
+    "id": "g_1797516454665_205",
+    "title": "おもしろイモンコレクション　虎来楽がるふ",
     "category": "おもしろいもんコレクション",
-    "characterId": "c_03",
-    "characterName": "翠浜リプル",
+    "characterId": "c_01",
+    "characterName": "蒼逆さふゆ",
     "spec": "",
     "tags": [
       "おもしろいもんコレクション"
@@ -5720,54 +5760,6 @@
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
     "imageUrl": "images/img_122.webp",
-    "imageUrl2": ""
-  },
-  {
-    "id": "g_1797516390038_885",
-    "title": "おもしろイモンコレクション　加賀見メイ",
-    "category": "おもしろいもんコレクション",
-    "characterId": "c_30",
-    "characterName": "加賀見メイ",
-    "spec": "",
-    "tags": [
-      "おもしろいもんコレクション"
-    ],
-    "badge": "",
-    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
-    "imageUrl": "images/img_123.webp",
-    "imageUrl2": ""
-  },
-  {
-    "id": "g_1797516363656_292",
-    "title": "おもしろイモンコレクション　虎闇ガルフ",
-    "category": "おもしろいもんコレクション",
-    "characterId": "c_torayami_garufu",
-    "characterName": "虎闇ガルフ",
-    "spec": "",
-    "tags": [
-      "おもしろいもんコレクション"
-    ],
-    "badge": "",
-    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
-    "imageUrl": "images/img_124.webp",
-    "imageUrl2": ""
-  },
-  {
-    "id": "g_1797516454665_205",
-    "title": "おもしろイモンコレクション　虎来楽がるふ",
-    "category": "おもしろいもんコレクション",
-    "characterId": "c_02",
-    "characterName": "虎来楽がるふ",
-    "spec": "",
-    "tags": [
-      "おもしろいもんコレクション"
-    ],
-    "badge": "",
-    "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
-    "imageUrl": "images/img_125.webp",
     "imageUrl2": ""
   },
   {
@@ -5783,7 +5775,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7903026",
-    "imageUrl": "images/img_126.webp",
+    "imageUrl": "images/img_123.webp",
     "imageUrl2": ""
   },
   {
@@ -5794,7 +5786,7 @@
     "characterName": "熊田ロック",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_127.webp",
+    "imageUrl": "images/img_124.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906957",
     "tags": [
       "ケモブラリン"
@@ -5809,7 +5801,7 @@
     "characterName": "赤井セイジ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_128.webp",
+    "imageUrl": "images/img_125.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906952",
     "tags": [
       "ケモブラリン"
@@ -5824,7 +5816,7 @@
     "characterName": "シャーデン・フォルモント",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_129.webp",
+    "imageUrl": "images/img_126.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906943",
     "tags": [
       "ケモブラリン"
@@ -5839,7 +5831,7 @@
     "characterName": "吾真神ヨシ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_130.webp",
+    "imageUrl": "images/img_127.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906937",
     "tags": [
       "ケモブラリン"
@@ -5854,7 +5846,7 @@
     "characterName": "こな狼",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_131.webp",
+    "imageUrl": "images/img_128.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906928",
     "tags": [
       "ケモブラリン"
@@ -5869,7 +5861,7 @@
     "characterName": "弓影フレディ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_132.webp",
+    "imageUrl": "images/img_129.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906920",
     "tags": [
       "ケモブラリン"
@@ -5884,7 +5876,7 @@
     "characterName": "花狼ガブル",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_133.webp",
+    "imageUrl": "images/img_130.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906882",
     "tags": [
       "ケモブラリン"
@@ -5904,7 +5896,7 @@
     "badge": "NEW",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906848",
-    "imageUrl": "images/img_134.webp",
+    "imageUrl": "images/img_131.webp",
     "imageUrl2": ""
   },
   {
@@ -5920,7 +5912,7 @@
     "badge": "NEW",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906848",
-    "imageUrl": "",
+    "imageUrl": "images/img_132.webp",
     "imageUrl2": ""
   },
   {
@@ -5931,7 +5923,7 @@
     "characterName": "赤井セイジ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_135.webp",
+    "imageUrl": "images/img_133.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906844",
     "tags": [
       "ケモカン"
@@ -5946,7 +5938,7 @@
     "characterName": "赤井セイジ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_134.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906844",
     "tags": [
       "ケモカン"
@@ -5962,7 +5954,7 @@
     "characterName": "シャーデン・フォルモント",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_136.webp",
+    "imageUrl": "images/img_135.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906795",
     "tags": [
       "ケモカン"
@@ -5977,7 +5969,7 @@
     "characterName": "シャーデン・フォルモント",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_136.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906795",
     "tags": [
       "ケモカン"
@@ -6008,7 +6000,7 @@
     "characterName": "吾真神ヨシ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_138.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906785",
     "tags": [
       "ケモカン"
@@ -6024,7 +6016,7 @@
     "characterName": "こな狼",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_138.webp",
+    "imageUrl": "images/img_139.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906770",
     "tags": [
       "ケモカン"
@@ -6039,7 +6031,7 @@
     "characterName": "こな狼",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_140.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906770",
     "tags": [
       "ケモカン"
@@ -6055,7 +6047,7 @@
     "characterName": "弓影フレディ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_139.webp",
+    "imageUrl": "images/img_141.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906759",
     "tags": [
       "ケモカン"
@@ -6070,7 +6062,7 @@
     "characterName": "弓影フレディ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_142.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906759",
     "tags": [
       "ケモカン"
@@ -6086,7 +6078,7 @@
     "characterName": "花狼ガブル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_140.webp",
+    "imageUrl": "images/img_143.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906735",
     "tags": [
       "ケモカン"
@@ -6101,7 +6093,7 @@
     "characterName": "花狼ガブル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_144.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8906735",
     "tags": [
       "ケモカン"
@@ -6122,7 +6114,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723566",
-    "imageUrl": "images/img_141.webp",
+    "imageUrl": "images/img_145.webp",
     "imageUrl2": ""
   },
   {
@@ -6133,7 +6125,7 @@
     "characterName": "虎来楽がるふ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_142.webp",
+    "imageUrl": "images/img_146.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723566",
     "tags": [
       "ケモVキーホルダー"
@@ -6148,7 +6140,7 @@
     "characterName": "赤井セイジ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_143.webp",
+    "imageUrl": "images/img_147.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8904850",
     "tags": [
       "ケモVキーホルダー"
@@ -6163,7 +6155,7 @@
     "characterName": "熊田ロック",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_144.webp",
+    "imageUrl": "images/img_148.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8904849",
     "tags": [
       "ケモVキーホルダー"
@@ -6178,7 +6170,7 @@
     "characterName": "黒鋼ハク",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_145.webp",
+    "imageUrl": "images/img_149.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8904824",
     "tags": [
       "ケモVキーホルダー"
@@ -6193,7 +6185,7 @@
     "characterName": "枝水アルム",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_146.webp",
+    "imageUrl": "images/img_150.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5475813",
     "tags": [
       "ケモVキーホルダー"
@@ -6207,7 +6199,7 @@
     "characterName": "猪頭㐂福禄",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_147.webp",
+    "imageUrl": "images/img_151.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723797",
     "tags": [
       "ケモVキーホルダー"
@@ -6221,7 +6213,7 @@
     "characterName": "アルク・H・グレイシャー",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_148.webp",
+    "imageUrl": "images/img_152.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723864",
     "tags": [
       "ケモVキーホルダー"
@@ -6235,7 +6227,7 @@
     "characterName": "川鰐グラム",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_149.webp",
+    "imageUrl": "images/img_153.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723867",
     "tags": [
       "ケモVキーホルダー"
@@ -6249,7 +6241,7 @@
     "characterName": "翠浜リプル",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_150.webp",
+    "imageUrl": "images/img_154.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272694",
     "tags": [
       "ケモブラリン"
@@ -6263,7 +6255,7 @@
     "characterName": "ペアグッズ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_151.webp",
+    "imageUrl": "images/img_155.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272674",
     "tags": [
       "ペアグッズ",
@@ -6278,7 +6270,7 @@
     "characterName": "ペアグッズ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_152.webp",
+    "imageUrl": "images/img_156.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272660",
     "tags": [
       "ペアグッズ",
@@ -6293,7 +6285,7 @@
     "characterName": "ペアグッズ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_153.webp",
+    "imageUrl": "images/img_157.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272638",
     "tags": [
       "ペアグッズ",
@@ -6308,7 +6300,7 @@
     "characterName": "ペアグッズ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_154.webp",
+    "imageUrl": "images/img_158.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272604",
     "tags": [
       "ペアグッズ",
@@ -6338,7 +6330,7 @@
     "characterName": "津久井 爛天",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_155.webp",
+    "imageUrl": "images/img_159.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272421",
     "tags": [
       "ケモブラリン"
@@ -6352,7 +6344,7 @@
     "characterName": "小憩 ノア",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_156.webp",
+    "imageUrl": "images/img_160.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272385",
     "tags": [
       "ケモブラリン"
@@ -6366,7 +6358,7 @@
     "characterName": "赤尾ひろき",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_157.webp",
+    "imageUrl": "images/img_161.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272365",
     "tags": [
       "ケモブラリン"
@@ -6380,7 +6372,7 @@
     "characterName": "若葉ヒョウガ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_158.webp",
+    "imageUrl": "images/img_162.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272335",
     "tags": [
       "ケモブラリン"
@@ -6394,7 +6386,7 @@
     "characterName": "白黒悠遊",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_159.webp",
+    "imageUrl": "images/img_163.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272304",
     "tags": [
       "ケモブラリン"
@@ -6408,7 +6400,7 @@
     "characterName": "月詠ハロ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_160.webp",
+    "imageUrl": "images/img_164.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272221",
     "tags": [
       "ケモブラリン"
@@ -6422,7 +6414,7 @@
     "characterName": "風悠流 リース",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_161.webp",
+    "imageUrl": "images/img_165.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272171",
     "tags": [
       "ケモカン"
@@ -6437,7 +6429,7 @@
     "characterName": "風悠流 リース",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_166.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272171",
     "tags": [
       "ケモカン"
@@ -6453,7 +6445,7 @@
     "characterName": "風悠流 リース",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_162.webp",
+    "imageUrl": "images/img_167.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/8272026",
     "tags": [
       "ケモVキーホルダー"
@@ -6467,7 +6459,7 @@
     "characterName": "ペアグッズ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_163.webp",
+    "imageUrl": "images/img_168.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7913301",
     "tags": [
       "ペアグッズ",
@@ -6482,7 +6474,7 @@
     "characterName": "小憩 ノア",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_164.webp",
+    "imageUrl": "images/img_169.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7913176",
     "tags": [
       "ケモVキーホルダー"
@@ -6496,7 +6488,7 @@
     "characterName": "夜空 侑輝",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_165.webp",
+    "imageUrl": "images/img_170.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7913130",
     "tags": [
       "ケモVキーホルダー"
@@ -6510,7 +6502,7 @@
     "characterName": "十六夜レゴシ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_166.webp",
+    "imageUrl": "images/img_171.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7906581",
     "tags": [
       "ケモブラリン"
@@ -6524,7 +6516,7 @@
     "characterName": "十六夜レゴシ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_167.webp",
+    "imageUrl": "images/img_172.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7901228",
     "tags": [
       "ケモカン"
@@ -6538,7 +6530,7 @@
     "characterName": "十六夜レゴシ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_173.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7901228",
     "tags": [
       "ケモカン"
@@ -6553,7 +6545,7 @@
     "characterName": "月詠ハロ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_168.webp",
+    "imageUrl": "images/img_174.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664749",
     "tags": [
       "ケモカン"
@@ -6567,7 +6559,7 @@
     "characterName": "月詠ハロ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_175.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664749",
     "tags": [
       "ケモカン"
@@ -6582,7 +6574,7 @@
     "characterName": "小憩 ノア",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_169.webp",
+    "imageUrl": "images/img_176.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664746",
     "tags": [
       "ケモカン"
@@ -6596,7 +6588,7 @@
     "characterName": "小憩 ノア",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_177.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664746",
     "tags": [
       "ケモカン"
@@ -6616,7 +6608,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664743",
-    "imageUrl": "images/img_009.webp",
+    "imageUrl": "images/img_178.webp",
     "imageUrl2": ""
   },
   {
@@ -6632,7 +6624,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664743",
-    "imageUrl": "",
+    "imageUrl": "images/img_179.webp",
     "imageUrl2": ""
   },
   {
@@ -6643,7 +6635,7 @@
     "characterName": "夜空 侑輝",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_170.webp",
+    "imageUrl": "images/img_180.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664743",
     "tags": [
       "ケモカン"
@@ -6657,7 +6649,7 @@
     "characterName": "夜空 侑輝",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_181.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664743",
     "tags": [
       "ケモカン"
@@ -6672,7 +6664,7 @@
     "characterName": "天魅 狼牙",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_171.webp",
+    "imageUrl": "images/img_182.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664740",
     "tags": [
       "ケモカン"
@@ -6686,7 +6678,7 @@
     "characterName": "天魅 狼牙",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_183.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664740",
     "tags": [
       "ケモカン"
@@ -6701,7 +6693,7 @@
     "characterName": "ぬめゲコらいふ（ゲコわんこ）",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_172.webp",
+    "imageUrl": "images/img_184.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664737",
     "tags": [
       "ケモカン"
@@ -6715,7 +6707,7 @@
     "characterName": "ぬめゲコらいふ（ゲコわんこ）",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_185.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664737",
     "tags": [
       "ケモカン"
@@ -6730,7 +6722,7 @@
     "characterName": "ぬめゲコらいふ（ぬめねこ）",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_173.webp",
+    "imageUrl": "images/img_186.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664732",
     "tags": [
       "ケモカン"
@@ -6744,7 +6736,7 @@
     "characterName": "ぬめゲコらいふ（ぬめねこ）",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_187.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664732",
     "tags": [
       "ケモカン"
@@ -6759,7 +6751,7 @@
     "characterName": "アレス",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_174.webp",
+    "imageUrl": "images/img_188.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664724",
     "tags": [
       "ケモカン"
@@ -6773,7 +6765,7 @@
     "characterName": "アレス",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_189.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664724",
     "tags": [
       "ケモカン"
@@ -6788,7 +6780,7 @@
     "characterName": "狗狼カケル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_175.webp",
+    "imageUrl": "images/img_190.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664719",
     "tags": [
       "ケモカン"
@@ -6802,7 +6794,7 @@
     "characterName": "狗狼カケル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_191.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664719",
     "tags": [
       "ケモカン"
@@ -6817,7 +6809,7 @@
     "characterName": "兎奈ふみづき",
     "spec": "¥200~",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥200~）",
-    "imageUrl": "images/img_176.webp",
+    "imageUrl": "images/img_192.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664713",
     "tags": [
       "ケモカン"
@@ -6831,7 +6823,7 @@
     "characterName": "兎奈ふみづき",
     "spec": "¥200~",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥200~）",
-    "imageUrl": "",
+    "imageUrl": "images/img_193.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664713",
     "tags": [
       "ケモカン"
@@ -6846,7 +6838,7 @@
     "characterName": "黒鋼ハク",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_177.webp",
+    "imageUrl": "images/img_194.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664706",
     "tags": [
       "ケモカン"
@@ -6860,7 +6852,7 @@
     "characterName": "黒鋼ハク",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_195.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664706",
     "tags": [
       "ケモカン"
@@ -6875,7 +6867,7 @@
     "characterName": "水面音春",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_178.webp",
+    "imageUrl": "images/img_196.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664700",
     "tags": [
       "ケモカン"
@@ -6889,7 +6881,7 @@
     "characterName": "水面音春",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_197.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664700",
     "tags": [
       "ケモカン"
@@ -6904,7 +6896,7 @@
     "characterName": "ヤキ イモン",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_179.webp",
+    "imageUrl": "images/img_198.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664695",
     "tags": [
       "ケモカン"
@@ -6918,7 +6910,7 @@
     "characterName": "ヤキ イモン",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_199.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664695",
     "tags": [
       "ケモカン"
@@ -6933,7 +6925,7 @@
     "characterName": "マルス・サムスクィード（マル爺）",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_180.webp",
+    "imageUrl": "images/img_200.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664688",
     "tags": [
       "ケモカン"
@@ -6947,7 +6939,7 @@
     "characterName": "マルス・サムスクィード（マル爺）",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_201.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664688",
     "tags": [
       "ケモカン"
@@ -6962,7 +6954,7 @@
     "characterName": "雷音ガルル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_181.webp",
+    "imageUrl": "images/img_202.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664680",
     "tags": [
       "ケモカン"
@@ -6976,7 +6968,7 @@
     "characterName": "雷音ガルル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_203.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664680",
     "tags": [
       "ケモカン"
@@ -6991,7 +6983,7 @@
     "characterName": "宮鐘セフィリオ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_182.webp",
+    "imageUrl": "images/img_204.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664676",
     "tags": [
       "ケモカン"
@@ -7005,7 +6997,7 @@
     "characterName": "宮鐘セフィリオ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_205.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664676",
     "tags": [
       "ケモカン"
@@ -7020,7 +7012,7 @@
     "characterName": "天宮涼",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_183.webp",
+    "imageUrl": "images/img_206.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664672",
     "tags": [
       "ケモカン"
@@ -7034,7 +7026,7 @@
     "characterName": "天宮涼",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_207.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664672",
     "tags": [
       "ケモカン"
@@ -7049,7 +7041,7 @@
     "characterName": "天領いくと",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_184.webp",
+    "imageUrl": "images/img_208.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664667",
     "tags": [
       "ケモカン"
@@ -7063,7 +7055,7 @@
     "characterName": "天領いくと",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_209.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664667",
     "tags": [
       "ケモカン"
@@ -7078,7 +7070,7 @@
     "characterName": "究魔之ルウ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_185.webp",
+    "imageUrl": "images/img_210.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664664",
     "tags": [
       "ケモカン"
@@ -7092,7 +7084,7 @@
     "characterName": "究魔之ルウ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_211.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664664",
     "tags": [
       "ケモカン"
@@ -7107,7 +7099,7 @@
     "characterName": "赤尾ひろき",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_186.webp",
+    "imageUrl": "images/img_212.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664659",
     "tags": [
       "ケモカン"
@@ -7121,7 +7113,7 @@
     "characterName": "赤尾ひろき",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_213.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664659",
     "tags": [
       "ケモカン"
@@ -7136,7 +7128,7 @@
     "characterName": "氷輝ひろむ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_187.webp",
+    "imageUrl": "images/img_214.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664656",
     "tags": [
       "ケモカン"
@@ -7150,7 +7142,7 @@
     "characterName": "氷輝ひろむ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_215.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664656",
     "tags": [
       "ケモカン"
@@ -7170,7 +7162,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664649",
-    "imageUrl": "images/img_188.webp",
+    "imageUrl": "images/img_216.webp",
     "imageUrl2": ""
   },
   {
@@ -7186,7 +7178,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664649",
-    "imageUrl": "",
+    "imageUrl": "images/img_217.webp",
     "imageUrl2": ""
   },
   {
@@ -7197,7 +7189,7 @@
     "characterName": "髙島そら",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_189.webp",
+    "imageUrl": "images/img_218.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664646",
     "tags": [
       "ケモカン"
@@ -7211,7 +7203,7 @@
     "characterName": "髙島そら",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_219.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664646",
     "tags": [
       "ケモカン"
@@ -7226,7 +7218,7 @@
     "characterName": "加賀見メイ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_190.webp",
+    "imageUrl": "images/img_220.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664640",
     "tags": [
       "ケモカン"
@@ -7240,7 +7232,7 @@
     "characterName": "加賀見メイ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_221.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664640",
     "tags": [
       "ケモカン"
@@ -7255,7 +7247,7 @@
     "characterName": "川鰐グラム",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_191.webp",
+    "imageUrl": "images/img_222.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664636",
     "tags": [
       "ケモカン"
@@ -7269,7 +7261,7 @@
     "characterName": "川鰐グラム",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_223.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664636",
     "tags": [
       "ケモカン"
@@ -7284,7 +7276,7 @@
     "characterName": "葉月蓮",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_192.webp",
+    "imageUrl": "images/img_224.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664628",
     "tags": [
       "ケモカン"
@@ -7298,7 +7290,7 @@
     "characterName": "葉月蓮",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_225.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664628",
     "tags": [
       "ケモカン"
@@ -7313,7 +7305,7 @@
     "characterName": "アルク・H・グレイシャー",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_193.webp",
+    "imageUrl": "images/img_226.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664617",
     "tags": [
       "ケモカン"
@@ -7332,7 +7324,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/",
-    "imageUrl": "images/img_008.webp",
+    "imageUrl": "images/img_227.webp",
     "imageUrl2": ""
   },
   {
@@ -7343,7 +7335,7 @@
     "characterName": "アルク・H・グレイシャー",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_228.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664617",
     "tags": [
       "ケモカン"
@@ -7363,7 +7355,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/",
-    "imageUrl": "",
+    "imageUrl": "images/img_229.webp",
     "imageUrl2": ""
   },
   {
@@ -7374,7 +7366,7 @@
     "characterName": "白黒悠遊",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_194.webp",
+    "imageUrl": "images/img_230.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664593",
     "tags": [
       "ケモカン"
@@ -7388,7 +7380,7 @@
     "characterName": "白黒悠遊",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_231.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664593",
     "tags": [
       "ケモカン"
@@ -7403,7 +7395,7 @@
     "characterName": "白波らいと",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_195.webp",
+    "imageUrl": "images/img_232.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664590",
     "tags": [
       "ケモカン"
@@ -7417,7 +7409,7 @@
     "characterName": "白波らいと",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_233.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664590",
     "tags": [
       "ケモカン"
@@ -7432,7 +7424,7 @@
     "characterName": "月元拓狼",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_196.webp",
+    "imageUrl": "images/img_234.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664582",
     "tags": [
       "ケモカン"
@@ -7446,7 +7438,7 @@
     "characterName": "月元拓狼",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_235.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664582",
     "tags": [
       "ケモカン"
@@ -7461,7 +7453,7 @@
     "characterName": "一ノ瀬カイ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_197.webp",
+    "imageUrl": "images/img_236.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664573",
     "tags": [
       "ケモカン"
@@ -7475,7 +7467,7 @@
     "characterName": "一ノ瀬カイ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_237.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664573",
     "tags": [
       "ケモカン"
@@ -7490,7 +7482,7 @@
     "characterName": "黒井獅音",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_198.webp",
+    "imageUrl": "images/img_238.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664568",
     "tags": [
       "ケモカン"
@@ -7504,7 +7496,7 @@
     "characterName": "黒井獅音",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_239.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664568",
     "tags": [
       "ケモカン"
@@ -7519,7 +7511,7 @@
     "characterName": "犬巻ソラ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_199.webp",
+    "imageUrl": "images/img_240.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664557",
     "tags": [
       "ケモカン"
@@ -7533,7 +7525,7 @@
     "characterName": "犬巻ソラ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_241.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664557",
     "tags": [
       "ケモカン"
@@ -7548,7 +7540,7 @@
     "characterName": "うたかたカオル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_200.webp",
+    "imageUrl": "images/img_242.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664547",
     "tags": [
       "ケモカン"
@@ -7562,7 +7554,7 @@
     "characterName": "うたかたカオル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_243.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664547",
     "tags": [
       "ケモカン"
@@ -7577,7 +7569,7 @@
     "characterName": "化け猫",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_201.webp",
+    "imageUrl": "images/img_244.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664542",
     "tags": [
       "ケモカン"
@@ -7591,7 +7583,7 @@
     "characterName": "化け猫",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_245.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664542",
     "tags": [
       "ケモカン"
@@ -7606,7 +7598,7 @@
     "characterName": "枝水アルム",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_202.webp",
+    "imageUrl": "images/img_246.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664536",
     "tags": [
       "ケモカン"
@@ -7620,7 +7612,7 @@
     "characterName": "枝水アルム",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_247.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664536",
     "tags": [
       "ケモカン"
@@ -7635,7 +7627,7 @@
     "characterName": "しろべあ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_203.webp",
+    "imageUrl": "images/img_248.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664532",
     "tags": [
       "ケモカン"
@@ -7649,7 +7641,7 @@
     "characterName": "しろべあ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_249.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664532",
     "tags": [
       "ケモカン"
@@ -7664,7 +7656,7 @@
     "characterName": "星音ユウ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_204.webp",
+    "imageUrl": "images/img_250.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664522",
     "tags": [
       "ケモカン"
@@ -7678,7 +7670,7 @@
     "characterName": "星音ユウ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_251.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664522",
     "tags": [
       "ケモカン"
@@ -7693,7 +7685,7 @@
     "characterName": "犬飼犬也",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_205.webp",
+    "imageUrl": "images/img_252.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664510",
     "tags": [
       "ケモカン"
@@ -7707,7 +7699,7 @@
     "characterName": "犬飼犬也",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_253.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664510",
     "tags": [
       "ケモカン"
@@ -7722,7 +7714,7 @@
     "characterName": "紅林夜一",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_206.webp",
+    "imageUrl": "images/img_254.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664497",
     "tags": [
       "ケモカン"
@@ -7736,7 +7728,7 @@
     "characterName": "紅林夜一",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_255.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664497",
     "tags": [
       "ケモカン"
@@ -7751,7 +7743,7 @@
     "characterName": "猪頭㐂福禄",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_207.webp",
+    "imageUrl": "images/img_256.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664486",
     "tags": [
       "ケモカン"
@@ -7765,7 +7757,7 @@
     "characterName": "猪頭㐂福禄",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_257.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664486",
     "tags": [
       "ケモカン"
@@ -7780,7 +7772,7 @@
     "characterName": "音月たまき",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_208.webp",
+    "imageUrl": "images/img_258.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664476",
     "tags": [
       "ケモカン"
@@ -7794,7 +7786,7 @@
     "characterName": "音月たまき",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_259.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664476",
     "tags": [
       "ケモカン"
@@ -7809,7 +7801,7 @@
     "characterName": "鍛冶之熊ゴロッペ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_209.webp",
+    "imageUrl": "images/img_260.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664454",
     "tags": [
       "ケモカン"
@@ -7823,7 +7815,7 @@
     "characterName": "鍛冶之熊ゴロッペ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_261.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664454",
     "tags": [
       "ケモカン"
@@ -7838,7 +7830,7 @@
     "characterName": "大浪牙狼",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_210.webp",
+    "imageUrl": "images/img_262.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664442",
     "tags": [
       "ケモカン"
@@ -7852,7 +7844,7 @@
     "characterName": "大浪牙狼",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_263.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664442",
     "tags": [
       "ケモカン"
@@ -7867,7 +7859,7 @@
     "characterName": "若葉ヒョウガ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_211.webp",
+    "imageUrl": "images/img_264.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664428",
     "tags": [
       "ケモカン"
@@ -7881,7 +7873,7 @@
     "characterName": "若葉ヒョウガ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_265.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664428",
     "tags": [
       "ケモカン"
@@ -7896,7 +7888,7 @@
     "characterName": "来幸純胤",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_212.webp",
+    "imageUrl": "images/img_266.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664394",
     "tags": [
       "ケモカン"
@@ -7910,7 +7902,7 @@
     "characterName": "来幸純胤",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_267.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664394",
     "tags": [
       "ケモカン"
@@ -7925,7 +7917,7 @@
     "characterName": "日葵 ときと",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_213.webp",
+    "imageUrl": "images/img_268.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664386",
     "tags": [
       "ケモカン"
@@ -7939,7 +7931,7 @@
     "characterName": "日葵 ときと",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_269.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664386",
     "tags": [
       "ケモカン"
@@ -7954,7 +7946,7 @@
     "characterName": "栞屋センタ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_214.webp",
+    "imageUrl": "images/img_270.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664376",
     "tags": [
       "ケモカン"
@@ -7968,7 +7960,7 @@
     "characterName": "栞屋センタ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_271.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664376",
     "tags": [
       "ケモカン"
@@ -7983,7 +7975,7 @@
     "characterName": "翠浜リプル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_215.webp",
+    "imageUrl": "images/img_272.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664359",
     "tags": [
       "ケモカン"
@@ -7997,7 +7989,7 @@
     "characterName": "翠浜リプル",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_273.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664359",
     "tags": [
       "ケモカン"
@@ -8012,7 +8004,7 @@
     "characterName": "虎来楽がるふ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "images/img_216.webp",
+    "imageUrl": "images/img_274.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664235",
     "tags": [
       "ケモカン"
@@ -8031,7 +8023,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/",
-    "imageUrl": "images/img_217.webp",
+    "imageUrl": "images/img_275.webp",
     "imageUrl2": ""
   },
   {
@@ -8042,7 +8034,7 @@
     "characterName": "虎来楽がるふ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_276.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7664235",
     "tags": [
       "ケモカン"
@@ -8062,7 +8054,7 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
     "shopUrl": "https://sahugarukoubou.booth.pm/",
-    "imageUrl": "",
+    "imageUrl": "images/img_277.webp",
     "imageUrl2": ""
   },
   {
@@ -8087,7 +8079,7 @@
     "characterName": "蒼逆さふゆ",
     "spec": "¥300",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥300）",
-    "imageUrl": "",
+    "imageUrl": "images/img_278.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7663725",
     "tags": [
       "ケモカン"
@@ -8102,7 +8094,7 @@
     "characterName": "天魅 狼牙",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_218.webp",
+    "imageUrl": "images/img_279.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463467",
     "tags": [
       "ケモブラリン"
@@ -8122,8 +8114,8 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463454",
-    "imageUrl": "images/img_219.webp",
-    "imageUrl2": "images/img_220.webp"
+    "imageUrl": "images/img_280.webp",
+    "imageUrl2": "images/img_281.webp"
   },
   {
     "id": "g_96",
@@ -8139,8 +8131,8 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463429",
-    "imageUrl": "images/img_221.webp",
-    "imageUrl2": "images/img_222.webp"
+    "imageUrl": "images/img_282.webp",
+    "imageUrl2": "images/img_283.webp"
   },
   {
     "id": "g_97",
@@ -8150,7 +8142,7 @@
     "characterName": "狗狼カケル",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_223.webp",
+    "imageUrl": "images/img_284.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463386",
     "tags": [
       "ケモブラリン"
@@ -8164,7 +8156,7 @@
     "characterName": "兎奈ふみづき",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_224.webp",
+    "imageUrl": "images/img_285.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463374",
     "tags": [
       "ケモブラリン"
@@ -8178,7 +8170,7 @@
     "characterName": "黒鋼ハク",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_225.webp",
+    "imageUrl": "images/img_286.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463352",
     "tags": [
       "ケモブラリン"
@@ -8192,7 +8184,7 @@
     "characterName": "音月たまき",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_226.webp",
+    "imageUrl": "images/img_287.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463327",
     "tags": [
       "ケモブラリン"
@@ -8206,7 +8198,7 @@
     "characterName": "鍛冶之熊ゴロッペ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_227.webp",
+    "imageUrl": "images/img_288.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463309",
     "tags": [
       "ケモブラリン"
@@ -8220,7 +8212,7 @@
     "characterName": "白波らいと",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_228.webp",
+    "imageUrl": "images/img_289.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7463286",
     "tags": [
       "ケモブラリン"
@@ -8234,7 +8226,7 @@
     "characterName": "加賀見メイ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_229.webp",
+    "imageUrl": "images/img_290.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723871",
     "tags": [
       "ケモVキーホルダー"
@@ -8248,7 +8240,7 @@
     "characterName": "水面音春",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_230.webp",
+    "imageUrl": "images/img_291.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/7462593",
     "tags": [
       "ケモVキーホルダー"
@@ -8262,7 +8254,7 @@
     "characterName": "ヤキ イモン",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_231.webp",
+    "imageUrl": "images/img_292.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957995",
     "tags": [
       "ケモブラリン"
@@ -8276,7 +8268,7 @@
     "characterName": "天宮涼",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_232.webp",
+    "imageUrl": "images/img_293.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957978",
     "tags": [
       "ケモブラリン"
@@ -8290,7 +8282,7 @@
     "characterName": "天領いくと",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_233.webp",
+    "imageUrl": "images/img_294.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957969",
     "tags": [
       "ケモブラリン"
@@ -8310,8 +8302,8 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957957",
-    "imageUrl": "images/img_234.webp",
-    "imageUrl2": "images/img_235.webp"
+    "imageUrl": "images/img_295.webp",
+    "imageUrl2": "images/img_296.webp"
   },
   {
     "id": "g_109",
@@ -8321,7 +8313,7 @@
     "characterName": "月元拓狼",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_236.webp",
+    "imageUrl": "images/img_297.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957951",
     "tags": [
       "ケモブラリン"
@@ -8335,7 +8327,7 @@
     "characterName": "マルス・サムスクィード（マル爺）",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_237.webp",
+    "imageUrl": "images/img_298.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957943",
     "tags": [
       "ケモブラリン"
@@ -8349,7 +8341,7 @@
     "characterName": "雷音ガルル",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_238.webp",
+    "imageUrl": "images/img_299.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957938",
     "tags": [
       "ケモブラリン"
@@ -8363,7 +8355,7 @@
     "characterName": "宮鐘セフィリオ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_239.webp",
+    "imageUrl": "images/img_300.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957933",
     "tags": [
       "ケモブラリン"
@@ -8377,7 +8369,7 @@
     "characterName": "加賀見メイ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_240.webp",
+    "imageUrl": "images/img_301.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957924",
     "tags": [
       "ケモブラリン"
@@ -8391,7 +8383,7 @@
     "characterName": "髙島そら",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_241.webp",
+    "imageUrl": "images/img_302.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957915",
     "tags": [
       "ケモブラリン"
@@ -8405,7 +8397,7 @@
     "characterName": "栞屋センタ",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_242.webp",
+    "imageUrl": "images/img_303.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957906",
     "tags": [
       "ケモブラリン"
@@ -8419,7 +8411,7 @@
     "characterName": "日葵 ときと",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_243.webp",
+    "imageUrl": "images/img_304.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957899",
     "tags": [
       "ケモブラリン"
@@ -8433,7 +8425,7 @@
     "characterName": "翠浜リプル",
     "spec": "¥1,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
-    "imageUrl": "images/img_244.webp",
+    "imageUrl": "images/img_305.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957891",
     "tags": [
       "ケモブラリン"
@@ -8453,8 +8445,8 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957834",
-    "imageUrl": "images/img_245.webp",
-    "imageUrl2": "images/img_246.webp"
+    "imageUrl": "images/img_306.webp",
+    "imageUrl2": "images/img_307.webp"
   },
   {
     "id": "g_119",
@@ -8470,8 +8462,8 @@
     "badge": "",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥1,000）",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6955877",
-    "imageUrl": "images/img_247.webp",
-    "imageUrl2": "images/img_248.webp"
+    "imageUrl": "images/img_308.webp",
+    "imageUrl2": "images/img_309.webp"
   },
   {
     "id": "g_120",
@@ -8481,7 +8473,7 @@
     "characterName": "パーツ",
     "spec": "¥500",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥500）",
-    "imageUrl": "images/img_249.webp",
+    "imageUrl": "images/img_310.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6957726",
     "tags": [
       "ケモブラリン"
@@ -8495,7 +8487,7 @@
     "characterName": "虎来楽がるふ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_250.webp",
+    "imageUrl": "images/img_311.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6958012",
     "tags": [
       "ケモVキーホルダー"
@@ -8509,7 +8501,7 @@
     "characterName": "ペアグッズ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_251.webp",
+    "imageUrl": "images/img_312.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6955806",
     "tags": [
       "ペアグッズ",
@@ -8524,7 +8516,7 @@
     "characterName": "マルス・サムスクィード（マル爺）",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_252.webp",
+    "imageUrl": "images/img_313.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6955797",
     "tags": [
       "ケモVキーホルダー"
@@ -8538,7 +8530,7 @@
     "characterName": "雷音ガルル",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_253.webp",
+    "imageUrl": "images/img_314.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6955790",
     "tags": [
       "ケモVキーホルダー"
@@ -8552,7 +8544,7 @@
     "characterName": "宮鐘セフィリオ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_254.webp",
+    "imageUrl": "images/img_315.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6955773",
     "tags": [
       "ケモVキーホルダー"
@@ -8566,7 +8558,7 @@
     "characterName": "天宮涼",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_255.webp",
+    "imageUrl": "images/img_316.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6955752",
     "tags": [
       "ケモVキーホルダー"
@@ -8580,7 +8572,7 @@
     "characterName": "Live2Dアイテム",
     "spec": "¥0",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥0）",
-    "imageUrl": "images/img_256.webp",
+    "imageUrl": "images/img_317.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6519838",
     "tags": []
   },
@@ -8592,7 +8584,7 @@
     "characterName": "Live2Dアイテム",
     "spec": "¥0",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥0）",
-    "imageUrl": "images/img_257.webp",
+    "imageUrl": "images/img_318.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6454723",
     "tags": []
   },
@@ -8604,7 +8596,7 @@
     "characterName": "Live2Dアイテム",
     "spec": "¥0",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥0）",
-    "imageUrl": "images/img_258.webp",
+    "imageUrl": "images/img_319.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6388926",
     "tags": []
   },
@@ -8616,7 +8608,7 @@
     "characterName": "Live2Dアイテム",
     "spec": "¥0",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥0）",
-    "imageUrl": "images/img_259.webp",
+    "imageUrl": "images/img_320.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6366897",
     "tags": []
   },
@@ -8628,7 +8620,7 @@
     "characterName": "Live2Dアイテム",
     "spec": "¥0",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥0）",
-    "imageUrl": "images/img_260.webp",
+    "imageUrl": "images/img_321.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6324317",
     "tags": []
   },
@@ -8640,7 +8632,7 @@
     "characterName": "究魔之ルウ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_261.webp",
+    "imageUrl": "images/img_322.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6138201",
     "tags": [
       "ケモVキーホルダー"
@@ -8654,7 +8646,7 @@
     "characterName": "ペアグッズ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_262.webp",
+    "imageUrl": "images/img_323.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6138194",
     "tags": [
       "ペアグッズ",
@@ -8669,7 +8661,7 @@
     "characterName": "ペアグッズ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_263.webp",
+    "imageUrl": "images/img_324.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6138189",
     "tags": [
       "ペアグッズ",
@@ -8684,7 +8676,7 @@
     "characterName": "赤尾ひろき",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_264.webp",
+    "imageUrl": "images/img_325.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6138183",
     "tags": [
       "ケモVキーホルダー"
@@ -8698,7 +8690,7 @@
     "characterName": "氷輝ひろむ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_265.webp",
+    "imageUrl": "images/img_326.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6138171",
     "tags": [
       "ケモVキーホルダー"
@@ -8712,7 +8704,7 @@
     "characterName": "髙島そら",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_266.webp",
+    "imageUrl": "images/img_327.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6138165",
     "tags": [
       "ケモVキーホルダー"
@@ -8726,7 +8718,7 @@
     "characterName": "津久井 爛天",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_267.webp",
+    "imageUrl": "images/img_328.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/6138141",
     "tags": [
       "ケモVキーホルダー"
@@ -8740,7 +8732,7 @@
     "characterName": "葉月蓮",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_268.webp",
+    "imageUrl": "images/img_329.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723866",
     "tags": [
       "ケモVキーホルダー"
@@ -8754,7 +8746,7 @@
     "characterName": "白黒悠遊",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_269.webp",
+    "imageUrl": "images/img_330.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723863",
     "tags": [
       "ケモVキーホルダー"
@@ -8768,7 +8760,7 @@
     "characterName": "月元拓狼",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_270.webp",
+    "imageUrl": "images/img_331.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723861",
     "tags": [
       "ケモVキーホルダー"
@@ -8782,7 +8774,7 @@
     "characterName": "一ノ瀬カイ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_271.webp",
+    "imageUrl": "images/img_332.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723846",
     "tags": [
       "ケモVキーホルダー"
@@ -8796,7 +8788,7 @@
     "characterName": "黒井獅音",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_272.webp",
+    "imageUrl": "images/img_333.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723843",
     "tags": [
       "ケモVキーホルダー"
@@ -8810,7 +8802,7 @@
     "characterName": "犬巻ソラ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_273.webp",
+    "imageUrl": "images/img_334.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723840",
     "tags": [
       "ケモVキーホルダー"
@@ -8824,7 +8816,7 @@
     "characterName": "化け猫",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_274.webp",
+    "imageUrl": "images/img_335.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723837",
     "tags": [
       "ケモVキーホルダー"
@@ -8838,7 +8830,7 @@
     "characterName": "しろべあ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_275.webp",
+    "imageUrl": "images/img_336.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723830",
     "tags": [
       "ケモVキーホルダー"
@@ -8852,7 +8844,7 @@
     "characterName": "星音ユウ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_276.webp",
+    "imageUrl": "images/img_337.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723813",
     "tags": [
       "ケモVキーホルダー"
@@ -8866,7 +8858,7 @@
     "characterName": "紅林夜一",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_277.webp",
+    "imageUrl": "images/img_338.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723799",
     "tags": [
       "ケモVキーホルダー"
@@ -8880,7 +8872,7 @@
     "characterName": "音月たまき",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_278.webp",
+    "imageUrl": "images/img_339.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723794",
     "tags": [
       "ケモVキーホルダー"
@@ -8894,7 +8886,7 @@
     "characterName": "鍛冶之熊ゴロッペ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_279.webp",
+    "imageUrl": "images/img_340.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723793",
     "tags": [
       "ケモVキーホルダー"
@@ -8908,7 +8900,7 @@
     "characterName": "大浪牙狼",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_280.webp",
+    "imageUrl": "images/img_341.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723782",
     "tags": [
       "ケモVキーホルダー"
@@ -8922,7 +8914,7 @@
     "characterName": "若葉ヒョウガ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_281.webp",
+    "imageUrl": "images/img_342.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723775",
     "tags": [
       "ケモVキーホルダー"
@@ -8936,7 +8928,7 @@
     "characterName": "来幸純胤",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_282.webp",
+    "imageUrl": "images/img_343.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723770",
     "tags": [
       "ケモVキーホルダー"
@@ -8950,7 +8942,7 @@
     "characterName": "日葵 ときと",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_283.webp",
+    "imageUrl": "images/img_344.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723764",
     "tags": [
       "ケモVキーホルダー"
@@ -8964,7 +8956,7 @@
     "characterName": "栞屋センタ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_284.webp",
+    "imageUrl": "images/img_345.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723582",
     "tags": [
       "ケモVキーホルダー"
@@ -8978,7 +8970,7 @@
     "characterName": "翠浜リプル",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_285.webp",
+    "imageUrl": "images/img_346.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723574",
     "tags": [
       "ケモVキーホルダー"
@@ -8992,7 +8984,7 @@
     "characterName": "蒼逆さふゆ",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_286.webp",
+    "imageUrl": "images/img_347.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723550",
     "tags": [
       "ケモVキーホルダー"
@@ -9006,7 +8998,7 @@
     "characterName": "影宮さいか",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_287.webp",
+    "imageUrl": "images/img_348.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723534",
     "tags": [
       "ケモVキーホルダー"
@@ -9020,7 +9012,7 @@
     "characterName": "白波らいと",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_288.webp",
+    "imageUrl": "images/img_349.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723531",
     "tags": [
       "ケモVキーホルダー"
@@ -9034,7 +9026,7 @@
     "characterName": "うたかたカオル",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_289.webp",
+    "imageUrl": "images/img_350.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723526",
     "tags": [
       "ケモVキーホルダー"
@@ -9048,7 +9040,7 @@
     "characterName": "犬飼犬也",
     "spec": "¥2,000",
     "desc": "さふがる工房 BOOTH公式販売アイテム（¥2,000）",
-    "imageUrl": "images/img_290.webp",
+    "imageUrl": "images/img_351.webp",
     "shopUrl": "https://sahugarukoubou.booth.pm/items/5723513",
     "tags": [
       "ケモVキーホルダー"
@@ -12754,9 +12746,4 @@
     });
   })();
 </script>
-<div id="safuyuGaPrivacyNote" style="text-align:center;font-size:11.5px;color:#94a3b8;padding:12px 16px 64px;line-height:1.6;">
-  当サイトではアクセス解析のため Google アナリティクス（Cookieを使用）を利用しています。詳細は
-  <a href="https://www.google.com/policies/privacy/partners/" target="_blank" rel="noopener noreferrer" style="color:#60a5fa;text-decoration:underline;">Google のポリシー</a>
-  をご確認ください。
-</div>
 </body></html>
